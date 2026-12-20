@@ -1,0 +1,787 @@
+TicksPerSecond :  10000000000 
+
+Topology: topology.txt  Nodes: 8  Links: 10 
+
+  0   1   -50.0
+  1   0   -50.0
+  1   4   -50.0
+  4   1   -50.0
+  1   7   -50.0
+  7   1   -50.0
+  1   2   -50.0
+  2   1   -50.0
+  4   5   -50.0
+  5   4   -50.0
+0:0:10.000000014 DEBUG (4): Radio initialized successfully!!!
+0:0:10.000000028 DEBUG (0): SIES setup: p = 59fb2a7e89557f6a124a72c9c5d07afcb522d2af8d6f9e38bc085112cad5fc93 
+0:0:10.000000037 DEBUG (7): Radio initialized successfully!!!
+0:0:10.000000038 DEBUG (0): Radio initialized successfully!!!
+0:0:10.000000038 DEBUG (0): ROOT: queryType= 3 (1=SECURE SUM, 2=SECURE AVG, 3=SECURE VARIANCE) , epochSec= 50 
+0:0:10.000000038 DEBUG (0): NodeID= 0 : EpochTimer started, depth= 0 , first fire at 51200 ms, period 51200 ms 
+0:0:10.000000042 DEBUG (1): Radio initialized successfully!!!
+0:0:10.000000056 DEBUG (2): Radio initialized successfully!!!
+0:0:10.000000069 DEBUG (3): Radio initialized successfully!!!
+0:0:10.000000073 DEBUG (5): Radio initialized successfully!!!
+0:0:10.000000104 DEBUG (6): Radio initialized successfully!!!
+0:0:10.200195350 DEBUG (0): RoutingMsgTimer fired!  radioBusy = False 
+0:0:10.200195350 DEBUG (0): Sending RoutingMsg... 
+0:0:10.200195350 DEBUG (0): SendTask() posted!!
+0:0:10.200195350 DEBUG (0): RoutingMsg enqueued successfully in SendingQueue!!!
+0:0:10.200195360 DEBUG (0): sendRoutingTask(): Send returned success!!!
+0:0:10.208465576 DEBUG (1): ### RoutingReceive.receive() start ##### 
+0:0:10.208465576 DEBUG (1): Something received!!!  from 0 
+0:0:10.208465576 DEBUG (1): ### RoutingReceive.receive() end ##### 
+0:0:10.208465586 DEBUG (1): ReceiveRoutingTask(): len=3 
+0:0:10.208465586 DEBUG (1): receiveRoutingTask():senderID= 0 , depth= 0 
+0:0:10.208465586 DEBUG (1): NodeID= 1 : learned queryType= 3 , epochSec= 50 
+0:0:10.208465586 DEBUG (1): NodeID= 1 : EpochTimer started, depth= 1 , first fire at 51100 ms, period 51200 ms 
+0:0:10.208465586 DEBUG (1): NodeID= 1 : curdepth= 1 , parentID= 0 
+0:0:10.208633422 DEBUG (0): A Routing package sent... True 
+0:0:10.208633422 DEBUG (0): Package sent True 
+0:0:10.586914104 DEBUG (1): RoutingMsgTimer fired!  radioBusy = False 
+0:0:10.586914104 DEBUG (1): Sending RoutingMsg... 
+0:0:10.586914104 DEBUG (1): SendTask() posted!!
+0:0:10.586914104 DEBUG (1): RoutingMsg enqueued successfully in SendingQueue!!!
+0:0:10.586914114 DEBUG (1): sendRoutingTask(): Send returned success!!!
+0:0:10.596939080 DEBUG (7): ### RoutingReceive.receive() start ##### 
+0:0:10.596939080 DEBUG (7): Something received!!!  from 1 
+0:0:10.596939080 DEBUG (7): ### RoutingReceive.receive() end ##### 
+0:0:10.596939080 DEBUG (4): ### RoutingReceive.receive() start ##### 
+0:0:10.596939080 DEBUG (4): Something received!!!  from 1 
+0:0:10.596939080 DEBUG (4): ### RoutingReceive.receive() end ##### 
+0:0:10.596939080 DEBUG (0): ### RoutingReceive.receive() start ##### 
+0:0:10.596939080 DEBUG (0): Something received!!!  from 1 
+0:0:10.596939080 DEBUG (0): ### RoutingReceive.receive() end ##### 
+0:0:10.596939090 DEBUG (7): ReceiveRoutingTask(): len=3 
+0:0:10.596939090 DEBUG (7): receiveRoutingTask():senderID= 1 , depth= 1 
+0:0:10.596939090 DEBUG (7): NodeID= 7 : learned queryType= 3 , epochSec= 50 
+0:0:10.596939090 DEBUG (7): NodeID= 7 : EpochTimer started, depth= 2 , first fire at 51000 ms, period 51200 ms 
+0:0:10.596939090 DEBUG (7): NodeID= 7 : curdepth= 2 , parentID= 1 
+0:0:10.596939090 DEBUG (4): ReceiveRoutingTask(): len=3 
+0:0:10.596939090 DEBUG (4): receiveRoutingTask():senderID= 1 , depth= 1 
+0:0:10.596939090 DEBUG (4): NodeID= 4 : learned queryType= 3 , epochSec= 50 
+0:0:10.596939090 DEBUG (4): NodeID= 4 : EpochTimer started, depth= 2 , first fire at 51000 ms, period 51200 ms 
+0:0:10.596939090 DEBUG (4): NodeID= 4 : curdepth= 2 , parentID= 1 
+0:0:10.596939090 DEBUG (0): ReceiveRoutingTask(): len=3 
+0:0:10.596939090 DEBUG (0): receiveRoutingTask():senderID= 1 , depth= 1 
+0:0:10.597106926 DEBUG (1): A Routing package sent... True 
+0:0:10.597106926 DEBUG (1): Package sent True 
+0:0:10.928710974 DEBUG (7): RoutingMsgTimer fired!  radioBusy = False 
+0:0:10.928710974 DEBUG (7): Sending RoutingMsg... 
+0:0:10.928710974 DEBUG (7): SendTask() posted!!
+0:0:10.928710974 DEBUG (7): RoutingMsg enqueued successfully in SendingQueue!!!
+0:0:10.928710984 DEBUG (7): sendRoutingTask(): Send returned success!!!
+0:0:10.936447145 DEBUG (1): ### RoutingReceive.receive() start ##### 
+0:0:10.936447145 DEBUG (1): Something received!!!  from 7 
+0:0:10.936447145 DEBUG (1): ### RoutingReceive.receive() end ##### 
+0:0:10.936447155 DEBUG (1): ReceiveRoutingTask(): len=3 
+0:0:10.936447155 DEBUG (1): receiveRoutingTask():senderID= 7 , depth= 2 
+0:0:10.936614991 DEBUG (7): A Routing package sent... True 
+0:0:10.936614991 DEBUG (7): Package sent True 
+0:0:10.992187514 DEBUG (4): RoutingMsgTimer fired!  radioBusy = False 
+0:0:10.992187514 DEBUG (4): Sending RoutingMsg... 
+0:0:10.992187514 DEBUG (4): SendTask() posted!!
+0:0:10.992187514 DEBUG (4): RoutingMsg enqueued successfully in SendingQueue!!!
+0:0:10.992187524 DEBUG (4): sendRoutingTask(): Send returned success!!!
+0:0:10.998626695 DEBUG (1): ### RoutingReceive.receive() start ##### 
+0:0:10.998626695 DEBUG (1): Something received!!!  from 4 
+0:0:10.998626695 DEBUG (1): ### RoutingReceive.receive() end ##### 
+0:0:10.998626705 DEBUG (1): ReceiveRoutingTask(): len=3 
+0:0:10.998626705 DEBUG (1): receiveRoutingTask():senderID= 4 , depth= 2 
+0:0:10.998794541 DEBUG (4): A Routing package sent... True 
+0:0:10.998794541 DEBUG (4): Package sent True 
+0:0:13.065429760 DEBUG (5): NodeID= 5 : no parent, JoinRequest 1 sent 
+0:0:13.065429770 DEBUG (5): sendRoutingTask(): Send returned success!!!
+0:0:13.068466251 DEBUG (4): ### RoutingReceive.receive() start ##### 
+0:0:13.068466251 DEBUG (4): Something received!!!  from 5 
+0:0:13.068466251 DEBUG (4): ### RoutingReceive.receive() end ##### 
+0:0:13.068466261 DEBUG (4): ReceiveRoutingTask(): len=0 
+0:0:13.068466261 DEBUG (4): NodeID= 4 : JoinRequest from 5, sending RoutingMsg again 
+0:0:13.068634097 DEBUG (5): A Routing package sent... True 
+0:0:13.068634097 DEBUG (5): Package sent True 
+0:0:13.069335993 DEBUG (2): NodeID= 2 : no parent, JoinRequest 1 sent 
+0:0:13.069336003 DEBUG (2): sendRoutingTask(): Send returned success!!!
+0:0:13.078063980 DEBUG (1): ### RoutingReceive.receive() start ##### 
+0:0:13.078063980 DEBUG (1): Something received!!!  from 2 
+0:0:13.078063980 DEBUG (1): ### RoutingReceive.receive() end ##### 
+0:0:13.078063990 DEBUG (1): ReceiveRoutingTask(): len=0 
+0:0:13.078063990 DEBUG (1): NodeID= 1 : JoinRequest from 2, sending RoutingMsg again 
+0:0:13.078231826 DEBUG (2): A Routing package sent... True 
+0:0:13.078231826 DEBUG (2): Package sent True 
+0:0:13.152343819 DEBUG (3): NodeID= 3 : no parent, JoinRequest 1 sent 
+0:0:13.152343829 DEBUG (3): sendRoutingTask(): Send returned success!!!
+0:0:13.162109417 DEBUG (1): RoutingMsgTimer fired!  radioBusy = False 
+0:0:13.162109417 DEBUG (1): Sending RoutingMsg... 
+0:0:13.162109417 DEBUG (1): SendTask() posted!!
+0:0:13.162109417 DEBUG (1): RoutingMsg enqueued successfully in SendingQueue!!!
+0:0:13.162109427 DEBUG (1): sendRoutingTask(): Send returned success!!!
+0:0:13.162536640 DEBUG (3): A Routing package sent... True 
+0:0:13.162536640 DEBUG (3): Package sent True 
+0:0:13.164062541 DEBUG (2): ### RoutingReceive.receive() start ##### 
+0:0:13.164062541 DEBUG (2): Something received!!!  from 1 
+0:0:13.164062541 DEBUG (2): ### RoutingReceive.receive() end ##### 
+0:0:13.164062541 DEBUG (7): ### RoutingReceive.receive() start ##### 
+0:0:13.164062541 DEBUG (7): Something received!!!  from 1 
+0:0:13.164062541 DEBUG (7): ### RoutingReceive.receive() end ##### 
+0:0:13.164062541 DEBUG (4): ### RoutingReceive.receive() start ##### 
+0:0:13.164062541 DEBUG (4): Something received!!!  from 1 
+0:0:13.164062541 DEBUG (4): ### RoutingReceive.receive() end ##### 
+0:0:13.164062541 DEBUG (0): ### RoutingReceive.receive() start ##### 
+0:0:13.164062541 DEBUG (0): Something received!!!  from 1 
+0:0:13.164062541 DEBUG (0): ### RoutingReceive.receive() end ##### 
+0:0:13.164062551 DEBUG (2): ReceiveRoutingTask(): len=3 
+0:0:13.164062551 DEBUG (2): receiveRoutingTask():senderID= 1 , depth= 1 
+0:0:13.164062551 DEBUG (2): NodeID= 2 : learned queryType= 3 , epochSec= 50 
+0:0:13.164062551 DEBUG (2): NodeID= 2 : EpochTimer started, depth= 2 , first fire at 51000 ms, period 51200 ms 
+0:0:13.164062551 DEBUG (2): NodeID= 2 : curdepth= 2 , parentID= 1 
+0:0:13.164062551 DEBUG (7): ReceiveRoutingTask(): len=3 
+0:0:13.164062551 DEBUG (7): receiveRoutingTask():senderID= 1 , depth= 1 
+0:0:13.164062551 DEBUG (4): ReceiveRoutingTask(): len=3 
+0:0:13.164062551 DEBUG (4): receiveRoutingTask():senderID= 1 , depth= 1 
+0:0:13.164062551 DEBUG (0): ReceiveRoutingTask(): len=3 
+0:0:13.164062551 DEBUG (0): receiveRoutingTask():senderID= 1 , depth= 1 
+0:0:13.164230386 DEBUG (1): A Routing package sent... True 
+0:0:13.164230386 DEBUG (1): Package sent True 
+0:0:13.195312604 DEBUG (6): NodeID= 6 : no parent, JoinRequest 1 sent 
+0:0:13.195312614 DEBUG (6): sendRoutingTask(): Send returned success!!!
+0:0:13.201202473 DEBUG (6): A Routing package sent... True 
+0:0:13.201202473 DEBUG (6): Package sent True 
+0:0:13.247070327 DEBUG (4): RoutingMsgTimer fired!  radioBusy = False 
+0:0:13.247070327 DEBUG (4): Sending RoutingMsg... 
+0:0:13.247070327 DEBUG (4): SendTask() posted!!
+0:0:13.247070327 DEBUG (4): RoutingMsg enqueued successfully in SendingQueue!!!
+0:0:13.247070337 DEBUG (4): sendRoutingTask(): Send returned success!!!
+0:0:13.253494249 DEBUG (5): ### RoutingReceive.receive() start ##### 
+0:0:13.253494249 DEBUG (5): Something received!!!  from 4 
+0:0:13.253494249 DEBUG (5): ### RoutingReceive.receive() end ##### 
+0:0:13.253494249 DEBUG (1): ### RoutingReceive.receive() start ##### 
+0:0:13.253494249 DEBUG (1): Something received!!!  from 4 
+0:0:13.253494249 DEBUG (1): ### RoutingReceive.receive() end ##### 
+0:0:13.253494259 DEBUG (5): ReceiveRoutingTask(): len=3 
+0:0:13.253494259 DEBUG (5): receiveRoutingTask():senderID= 4 , depth= 2 
+0:0:13.253494259 DEBUG (5): NodeID= 5 : learned queryType= 3 , epochSec= 50 
+0:0:13.253494259 DEBUG (5): NodeID= 5 : EpochTimer started, depth= 3 , first fire at 50900 ms, period 51200 ms 
+0:0:13.253494259 DEBUG (5): NodeID= 5 : curdepth= 3 , parentID= 4 
+0:0:13.253494259 DEBUG (1): ReceiveRoutingTask(): len=3 
+0:0:13.253494259 DEBUG (1): receiveRoutingTask():senderID= 4 , depth= 2 
+0:0:13.253662095 DEBUG (4): A Routing package sent... True 
+0:0:13.253662095 DEBUG (4): Package sent True 
+0:0:13.386718806 DEBUG (2): RoutingMsgTimer fired!  radioBusy = False 
+0:0:13.386718806 DEBUG (2): Sending RoutingMsg... 
+0:0:13.386718806 DEBUG (2): SendTask() posted!!
+0:0:13.386718806 DEBUG (2): RoutingMsg enqueued successfully in SendingQueue!!!
+0:0:13.386718816 DEBUG (2): sendRoutingTask(): Send returned success!!!
+0:0:13.390213058 DEBUG (1): ### RoutingReceive.receive() start ##### 
+0:0:13.390213058 DEBUG (1): Something received!!!  from 2 
+0:0:13.390213058 DEBUG (1): ### RoutingReceive.receive() end ##### 
+0:0:13.390213068 DEBUG (1): ReceiveRoutingTask(): len=3 
+0:0:13.390213068 DEBUG (1): receiveRoutingTask():senderID= 2 , depth= 2 
+0:0:13.390380904 DEBUG (2): A Routing package sent... True 
+0:0:13.390380904 DEBUG (2): Package sent True 
+0:0:13.603515698 DEBUG (5): RoutingMsgTimer fired!  radioBusy = False 
+0:0:13.603515698 DEBUG (5): Sending RoutingMsg... 
+0:0:13.603515698 DEBUG (5): SendTask() posted!!
+0:0:13.603515698 DEBUG (5): RoutingMsg enqueued successfully in SendingQueue!!!
+0:0:13.603515708 DEBUG (5): sendRoutingTask(): Send returned success!!!
+0:0:13.614379902 DEBUG (4): ### RoutingReceive.receive() start ##### 
+0:0:13.614379902 DEBUG (4): Something received!!!  from 5 
+0:0:13.614379902 DEBUG (4): ### RoutingReceive.receive() end ##### 
+0:0:13.614379912 DEBUG (4): ReceiveRoutingTask(): len=3 
+0:0:13.614379912 DEBUG (4): receiveRoutingTask():senderID= 5 , depth= 3 
+0:0:13.614547748 DEBUG (5): A Routing package sent... True 
+0:0:13.614547748 DEBUG (5): Package sent True 
+0:0:16.179687569 DEBUG (3): NodeID= 3 : no parent, JoinRequest 2 sent 
+0:0:16.179687579 DEBUG (3): sendRoutingTask(): Send returned success!!!
+0:0:16.183670100 DEBUG (3): A Routing package sent... True 
+0:0:16.183670100 DEBUG (3): Package sent True 
+0:0:16.333984479 DEBUG (6): NodeID= 6 : no parent, JoinRequest 2 sent 
+0:0:16.333984489 DEBUG (6): sendRoutingTask(): Send returned success!!!
+0:0:16.335754499 DEBUG (6): A Routing package sent... True 
+0:0:16.335754499 DEBUG (6): Package sent True 
+0:0:19.290039131 DEBUG (3): NodeID= 3 : no parent, JoinRequest 3 sent 
+0:0:19.290039141 DEBUG (3): sendRoutingTask(): Send returned success!!!
+0:0:19.293273986 DEBUG (3): A Routing package sent... True 
+0:0:19.293273986 DEBUG (3): Package sent True 
+0:0:19.493164167 DEBUG (6): NodeID= 6 : no parent, JoinRequest 3 sent 
+0:0:19.493164177 DEBUG (6): sendRoutingTask(): Send returned success!!!
+0:0:19.502868710 DEBUG (6): A Routing package sent... True 
+0:0:19.502868710 DEBUG (6): Package sent True 
+0:0:59.707031323 DEBUG (5): NodeID= 5 : EpochTimer fired, epoch= 1 , depth= 3 
+0:0:59.707031323 DEBUG (5): epoch= 1 node= 5 depth= 3 parent= 4 measurement= 58 
+0:0:59.730468823 DEBUG (5): epoch= 1 node= 5 to= 4 PSR= 0bb0b4313a5a4b719994f45c2e2f93f9c72233f01acf83f94e8ceb2421d6f0ef 
+0:0:59.730468833 DEBUG (5): epoch= 1 node= 5 to= 4 bytes= 41 
+0:0:59.741867092 DEBUG (4): receiveAggTask(): PSR of epoch 1 from child 5 merged 
+0:0:59.742034927 DEBUG (5): An Agg package sent... True 
+0:0:59.804687514 DEBUG (4): NodeID= 4 : EpochTimer fired, epoch= 1 , depth= 2 
+0:0:59.804687514 DEBUG (4): epoch= 1 node= 4 depth= 2 parent= 1 measurement= 94 
+0:0:59.804687537 DEBUG (7): NodeID= 7 : EpochTimer fired, epoch= 1 , depth= 2 
+0:0:59.804687537 DEBUG (7): epoch= 1 node= 7 depth= 2 parent= 1 measurement= 60 
+0:0:59.804687556 DEBUG (2): NodeID= 2 : EpochTimer fired, epoch= 1 , depth= 2 
+0:0:59.804687556 DEBUG (2): epoch= 1 node= 2 depth= 2 parent= 1 measurement= 32 
+0:0:59.814453139 DEBUG (4): epoch= 1 node= 4 to= 1 PSR= 0d421f0829e7be8c2ce6e58ff164ee551cc5ae613702c458d12c6f47c0b9fdcf 
+0:0:59.814453149 DEBUG (4): epoch= 1 node= 4 to= 1 bytes= 41 
+0:0:59.819335974 DEBUG (7): epoch= 1 node= 7 to= 1 PSR= 06ab4a5c55007e7edc479cd52d3d21602d5b90809c7396a104a4e5f9b46afa03 
+0:0:59.819335984 DEBUG (7): epoch= 1 node= 7 to= 1 bytes= 41 
+0:0:59.826400711 DEBUG (4): An Agg package sent... True 
+0:0:59.826568608 DEBUG (7): An Agg package sent... True 
+0:0:59.833007868 DEBUG (2): epoch= 1 node= 2 to= 1 PSR= 1b72cebb7cb8511a1d1547085fcb72e83794b2fe17479de982d59610526ab27e 
+0:0:59.833007878 DEBUG (2): epoch= 1 node= 2 to= 1 bytes= 41 
+0:0:59.836486872 DEBUG (1): receiveAggTask(): PSR of epoch 1 from child 2 merged 
+0:0:59.836654708 DEBUG (2): An Agg package sent... True 
+0:0:59.902343792 DEBUG (1): NodeID= 1 : EpochTimer fired, epoch= 1 , depth= 1 
+0:0:59.902343792 DEBUG (1): epoch= 1 node= 1 depth= 1 parent= 0 measurement= 60 
+0:0:59.922851604 DEBUG (1): epoch= 1 node= 1 to= 0 PSR= 4ba62eef62595f622c7f94e231e140d005c56d7a6557b8930181c3e7a04e404f 
+0:0:59.922851614 DEBUG (1): epoch= 1 node= 1 to= 0 bytes= 41 
+0:0:59.928482085 DEBUG (0): receiveAggTask(): PSR of epoch 1 from child 1 merged 
+0:0:59.928649920 DEBUG (1): An Agg package sent... True 
+0:1:0.000000038 DEBUG (0): 
+ ##################################### 
+0:1:0.000000038 DEBUG (0): #######   EPOCH   1    ############## 
+0:1:0.000000038 DEBUG (0): #####################################
+0:1:0.000000038 DEBUG (0): NodeID= 0 : EpochTimer fired, epoch= 1 , depth= 0 
+0:1:0.000000038 DEBUG (0): epoch= 1 node= 0 depth= 0 parent= 0 measurement= 69 
+0:1:0.000000038 DEBUG (0): EPOCH 1 : final PSR_t = 04656da867de2372c7813839965bd6043a3a0f18ecbc4a0b9b4c2de9a6232723 
+0:1:0.000000038 DEBUG (0): EPOCH 1 : decrypted fields: sumSq= 9385 , sum= 161 , count= 3 | participants (3): 0 1 2 
+0:1:0.000000038 DEBUG (0): EPOCH 1 : SECURE VARIANCE = 248.22 (sum= 161 , sumSq= 9385 , count= 3)  [integrity OK] 
+0:1:49.707031323 DEBUG (5): NodeID= 5 : EpochTimer fired, epoch= 2 , depth= 3 
+0:1:49.707031323 DEBUG (5): epoch= 2 node= 5 depth= 3 parent= 4 measurement= 55 
+0:1:49.739257885 DEBUG (5): epoch= 2 node= 5 to= 4 PSR= 0a9dfeddd78f9797105214f0c4648dd934daa90dec3b5d47b866b01dea3d0040 
+0:1:49.739257895 DEBUG (5): epoch= 2 node= 5 to= 4 bytes= 41 
+0:1:49.746521046 DEBUG (4): receiveAggTask(): PSR of epoch 2 from child 5 merged 
+0:1:49.746688882 DEBUG (5): An Agg package sent... True 
+0:1:49.804687514 DEBUG (4): NodeID= 4 : EpochTimer fired, epoch= 2 , depth= 2 
+0:1:49.804687514 DEBUG (4): epoch= 2 node= 4 depth= 2 parent= 1 measurement= 85 
+0:1:49.804687537 DEBUG (7): NodeID= 7 : EpochTimer fired, epoch= 2 , depth= 2 
+0:1:49.804687537 DEBUG (7): epoch= 2 node= 7 depth= 2 parent= 1 measurement= 63 
+0:1:49.804687556 DEBUG (2): NodeID= 2 : EpochTimer fired, epoch= 2 , depth= 2 
+0:1:49.804687556 DEBUG (2): epoch= 2 node= 2 depth= 2 parent= 1 measurement= 26 
+0:1:49.809570349 DEBUG (7): epoch= 2 node= 7 to= 1 PSR= 4ab6255dc4f6a1a5ce216eaec39fc6720d0b2ac32eee009155289938c1496190 
+0:1:49.809570359 DEBUG (7): epoch= 2 node= 7 to= 1 bytes= 41 
+0:1:49.818664554 DEBUG (1): receiveAggTask(): PSR of epoch 2 from child 7 merged 
+0:1:49.818832390 DEBUG (7): An Agg package sent... True 
+0:1:49.821289118 DEBUG (2): epoch= 2 node= 2 to= 1 PSR= 0b38e93a43a3469b580bf1bd8255335facbe18018c57f6feee880dcbb1282b4f 
+0:1:49.821289128 DEBUG (2): epoch= 2 node= 2 to= 1 bytes= 41 
+0:1:49.831741348 DEBUG (1): receiveAggTask(): PSR of epoch 2 from child 2 merged 
+0:1:49.831909184 DEBUG (2): An Agg package sent... True 
+0:1:49.833984389 DEBUG (4): epoch= 2 node= 4 to= 1 PSR= 0d899ab634b2a1594764eae8fd77cfea17d8dd84ffa4c19312cc708d85aeaa7c 
+0:1:49.833984399 DEBUG (4): epoch= 2 node= 4 to= 1 bytes= 41 
+0:1:49.845169036 DEBUG (1): receiveAggTask(): PSR of epoch 2 from child 4 merged 
+0:1:49.845336872 DEBUG (4): An Agg package sent... True 
+0:1:49.902343792 DEBUG (1): NodeID= 1 : EpochTimer fired, epoch= 2 , depth= 1 
+0:1:49.902343792 DEBUG (1): epoch= 2 node= 1 depth= 1 parent= 0 measurement= 47 
+0:1:49.950195354 DEBUG (1): epoch= 2 node= 1 to= 0 PSR= 2ffa55434d285f396ab04d63d9a9085e58dcd21f6126249f1b4b5b21a5da32b8 
+0:1:49.950195364 DEBUG (1): epoch= 2 node= 1 to= 0 bytes= 41 
+0:1:49.961791986 DEBUG (0): receiveAggTask(): PSR of epoch 2 from child 1 merged 
+0:1:49.961959822 DEBUG (1): An Agg package sent... True 
+0:1:50.000000038 DEBUG (0): 
+ ##################################### 
+0:1:50.000000038 DEBUG (0): #######   EPOCH   2    ############## 
+0:1:50.000000038 DEBUG (0): #####################################
+0:1:50.000000038 DEBUG (0): NodeID= 0 : EpochTimer fired, epoch= 2 , depth= 0 
+0:1:50.000000038 DEBUG (0): epoch= 2 node= 0 depth= 0 parent= 0 measurement= 74 
+0:1:50.000000038 DEBUG (0): EPOCH 2 : final PSR_t = 21a50fd653766a8f86d5a23e24d2cd3249a2d9dbacc650e19d9166125c6fda8a 
+0:1:50.000000038 DEBUG (0): EPOCH 2 : decrypted fields: sumSq= 22580 , sum= 350 , count= 6 | participants (6): 0 1 2 4 5 7 
+0:1:50.000000038 DEBUG (0): EPOCH 2 : SECURE VARIANCE = 360.56 (sum= 350 , sumSq= 22580 , count= 6)  [integrity OK] 
+0:2:39.707031323 DEBUG (5): NodeID= 5 : EpochTimer fired, epoch= 3 , depth= 3 
+0:2:39.707031323 DEBUG (5): epoch= 3 node= 5 depth= 3 parent= 4 measurement= 64 
+0:2:39.727539135 DEBUG (5): epoch= 3 node= 5 to= 4 PSR= 1a2297c215d0d3b22c80b05f97eea0565f316c4d8138189fada3acb87c4fb63d 
+0:2:39.727539145 DEBUG (5): epoch= 3 node= 5 to= 4 bytes= 41 
+0:2:39.731231761 DEBUG (4): receiveAggTask(): PSR of epoch 3 from child 5 merged 
+0:2:39.731399596 DEBUG (5): An Agg package sent... True 
+0:2:39.804687514 DEBUG (4): NodeID= 4 : EpochTimer fired, epoch= 3 , depth= 2 
+0:2:39.804687514 DEBUG (4): epoch= 3 node= 4 depth= 2 parent= 1 measurement= 94 
+0:2:39.804687537 DEBUG (7): NodeID= 7 : EpochTimer fired, epoch= 3 , depth= 2 
+0:2:39.804687537 DEBUG (7): epoch= 3 node= 7 depth= 2 parent= 1 measurement= 76 
+0:2:39.804687556 DEBUG (2): NodeID= 2 : EpochTimer fired, epoch= 3 , depth= 2 
+0:2:39.804687556 DEBUG (2): epoch= 3 node= 2 depth= 2 parent= 1 measurement= 30 
+0:2:39.813476599 DEBUG (7): epoch= 3 node= 7 to= 1 PSR= 522b186a59ca03959fb7f5d006b32a29f861831a166527ee87c7f1e17a5925bd 
+0:2:39.813476609 DEBUG (7): epoch= 3 node= 7 to= 1 bytes= 41 
+0:2:39.824020381 DEBUG (1): receiveAggTask(): PSR of epoch 3 from child 7 merged 
+0:2:39.824188217 DEBUG (7): An Agg package sent... True 
+0:2:39.843750056 DEBUG (2): epoch= 3 node= 2 to= 1 PSR= 163c7a45cdb5bc353f486ef5adb28500854457373f593f356dc2c0ef34503734 
+0:2:39.843750066 DEBUG (2): epoch= 3 node= 2 to= 1 bytes= 41 
+0:2:39.847259577 DEBUG (1): receiveAggTask(): PSR of epoch 3 from child 2 merged 
+0:2:39.847427413 DEBUG (2): An Agg package sent... True 
+0:2:39.850585952 DEBUG (4): epoch= 3 node= 4 to= 1 PSR= 41e7087d65fd7fd2014c096143c33194e3ec18ba38cddbbe0368cc127adb51d1 
+0:2:39.850585962 DEBUG (4): epoch= 3 node= 4 to= 1 bytes= 41 
+0:2:39.857818595 DEBUG (1): receiveAggTask(): PSR of epoch 3 from child 4 merged 
+0:2:39.857986431 DEBUG (4): An Agg package sent... True 
+0:2:39.902343792 DEBUG (1): NodeID= 1 : EpochTimer fired, epoch= 3 , depth= 1 
+0:2:39.902343792 DEBUG (1): epoch= 3 node= 1 depth= 1 parent= 0 measurement= 48 
+0:2:39.936523479 DEBUG (1): epoch= 3 node= 1 to= 0 PSR= 12d45572aec767be2bf49475b5ff7c8acfcaa5f4e4411bf56e6b8b5e913cece5 
+0:2:39.936523489 DEBUG (1): epoch= 3 node= 1 to= 0 bytes= 41 
+0:2:39.946762077 DEBUG (1): An Agg package sent... True 
+0:2:40.000000038 DEBUG (0): 
+ ##################################### 
+0:2:40.000000038 DEBUG (0): #######   EPOCH   3    ############## 
+0:2:40.000000038 DEBUG (0): #####################################
+0:2:40.000000038 DEBUG (0): NodeID= 0 : EpochTimer fired, epoch= 3 , depth= 0 
+0:2:40.000000038 DEBUG (0): epoch= 3 node= 0 depth= 0 parent= 0 measurement= 57 
+0:2:40.000000038 DEBUG (0): EPOCH 3 : final PSR_t = 163e6269bcf2df86cfd6f5249bab08cd891df88900d0eaed0ca0fe476f50fefa 
+0:2:40.000000038 DEBUG (0): EPOCH 3 : decrypted fields: sumSq= 3249 , sum= 57 , count= 1 | participants (1): 0 
+0:2:40.000000038 DEBUG (0): EPOCH 3 : SECURE VARIANCE = 0.00 (sum= 57 , sumSq= 3249 , count= 1)  [integrity OK] 
+0:3:29.707031323 DEBUG (5): NodeID= 5 : EpochTimer fired, epoch= 4 , depth= 3 
+0:3:29.707031323 DEBUG (5): epoch= 4 node= 5 depth= 3 parent= 4 measurement= 58 
+0:3:29.710937573 DEBUG (5): epoch= 4 node= 5 to= 4 PSR= 35315fe51d04e801ace12735859dffde798ac15677a759670bd91882d2010b3d 
+0:3:29.710937583 DEBUG (5): epoch= 4 node= 5 to= 4 bytes= 41 
+0:3:29.718093923 DEBUG (4): receiveAggTask(): PSR of epoch 4 from child 5 merged 
+0:3:29.718261759 DEBUG (5): An Agg package sent... True 
+0:3:29.804687514 DEBUG (4): NodeID= 4 : EpochTimer fired, epoch= 4 , depth= 2 
+0:3:29.804687514 DEBUG (4): epoch= 4 node= 4 depth= 2 parent= 1 measurement= 89 
+0:3:29.804687537 DEBUG (7): NodeID= 7 : EpochTimer fired, epoch= 4 , depth= 2 
+0:3:29.804687537 DEBUG (7): epoch= 4 node= 7 depth= 2 parent= 1 measurement= 66 
+0:3:29.804687556 DEBUG (2): NodeID= 2 : EpochTimer fired, epoch= 4 , depth= 2 
+0:3:29.804687556 DEBUG (2): epoch= 4 node= 2 depth= 2 parent= 1 measurement= 30 
+0:3:29.820312556 DEBUG (2): epoch= 4 node= 2 to= 1 PSR= 0d3ea9d69586fd1e0e6a50c5834016d914d13ac7318c30210d42a28a587f7d58 
+0:3:29.820312566 DEBUG (2): epoch= 4 node= 2 to= 1 bytes= 41 
+0:3:29.827606235 DEBUG (1): receiveAggTask(): PSR of epoch 4 from child 2 merged 
+0:3:29.827774070 DEBUG (2): An Agg package sent... True 
+0:3:29.837890662 DEBUG (7): epoch= 4 node= 7 to= 1 PSR= 2fcc740aac3e89402f5e66546d625434479e8e50b103da5d7f6c9f458e64999c 
+0:3:29.837890672 DEBUG (7): epoch= 4 node= 7 to= 1 bytes= 41 
+0:3:29.842773452 DEBUG (4): epoch= 4 node= 4 to= 1 PSR= 1d4b18814f3eb6e60ecf646d642f257231b174aa355e3641df58c1adb9a0a233 
+0:3:29.842773462 DEBUG (4): epoch= 4 node= 4 to= 1 bytes= 41 
+0:3:29.846481320 DEBUG (7): An Agg package sent... True 
+0:3:29.848464957 DEBUG (4): An Agg package sent... True 
+0:3:29.902343792 DEBUG (1): NodeID= 1 : EpochTimer fired, epoch= 4 , depth= 1 
+0:3:29.902343792 DEBUG (1): epoch= 4 node= 1 depth= 1 parent= 0 measurement= 59 
+0:3:29.927734417 DEBUG (1): epoch= 4 node= 1 to= 0 PSR= 154ad832807c1b87f41d2517c02c602511882b5d52b1e1c3edb4c44f4b16a206 
+0:3:29.927734427 DEBUG (1): epoch= 4 node= 1 to= 0 bytes= 41 
+0:3:29.931289714 DEBUG (0): receiveAggTask(): PSR of epoch 4 from child 1 merged 
+0:3:29.931457550 DEBUG (1): An Agg package sent... True 
+0:3:30.000000038 DEBUG (0): 
+ ##################################### 
+0:3:30.000000038 DEBUG (0): #######   EPOCH   4    ############## 
+0:3:30.000000038 DEBUG (0): #####################################
+0:3:30.000000038 DEBUG (0): NodeID= 0 : EpochTimer fired, epoch= 4 , depth= 0 
+0:3:30.000000038 DEBUG (0): epoch= 4 node= 0 depth= 0 parent= 0 measurement= 46 
+0:3:30.000000038 DEBUG (0): EPOCH 4 : final PSR_t = 33cb03899fb717d7b50e47b2d6ea358cee63b441c03fd3ca89ca295e65cfb10b 
+0:3:30.000000038 DEBUG (0): EPOCH 4 : decrypted fields: sumSq= 6497 , sum= 135 , count= 3 | participants (3): 0 1 2 
+0:3:30.000000038 DEBUG (0): EPOCH 4 : SECURE VARIANCE = 140.67 (sum= 135 , sumSq= 6497 , count= 3)  [integrity OK] 
+0:4:19.707031323 DEBUG (5): NodeID= 5 : EpochTimer fired, epoch= 5 , depth= 3 
+0:4:19.707031323 DEBUG (5): epoch= 5 node= 5 depth= 3 parent= 4 measurement= 50 
+0:4:19.747070385 DEBUG (5): epoch= 5 node= 5 to= 4 PSR= 40f4eb90fedf3f53606d88142fad3673fedf737c13a75fe9d77c4eec9efd4f7a 
+0:4:19.747070395 DEBUG (5): epoch= 5 node= 5 to= 4 bytes= 41 
+0:4:19.751907413 DEBUG (4): receiveAggTask(): PSR of epoch 5 from child 5 merged 
+0:4:19.752075249 DEBUG (5): An Agg package sent... True 
+0:4:19.804687514 DEBUG (4): NodeID= 4 : EpochTimer fired, epoch= 5 , depth= 2 
+0:4:19.804687514 DEBUG (4): epoch= 5 node= 4 depth= 2 parent= 1 measurement= 86 
+0:4:19.804687537 DEBUG (7): NodeID= 7 : EpochTimer fired, epoch= 5 , depth= 2 
+0:4:19.804687537 DEBUG (7): epoch= 5 node= 7 depth= 2 parent= 1 measurement= 76 
+0:4:19.804687556 DEBUG (2): NodeID= 2 : EpochTimer fired, epoch= 5 , depth= 2 
+0:4:19.804687556 DEBUG (2): epoch= 5 node= 2 depth= 2 parent= 1 measurement= 35 
+0:4:19.822265681 DEBUG (2): epoch= 5 node= 2 to= 1 PSR= 23ab762e2f1d8729cfe4790fe9f1222044783347a112f922373d8a6778b330a2 
+0:4:19.822265691 DEBUG (2): epoch= 5 node= 2 to= 1 bytes= 41 
+0:4:19.825485287 DEBUG (1): receiveAggTask(): PSR of epoch 5 from child 2 merged 
+0:4:19.825653122 DEBUG (2): An Agg package sent... True 
+0:4:19.826171912 DEBUG (7): epoch= 5 node= 7 to= 1 PSR= 214c368ca03401bb4dd546ec7d7d0292a1532ca01d9f8538cb7dbb8d31f63f24 
+0:4:19.826171922 DEBUG (7): epoch= 5 node= 7 to= 1 bytes= 41 
+0:4:19.834701545 DEBUG (1): receiveAggTask(): PSR of epoch 5 from child 7 merged 
+0:4:19.834869381 DEBUG (7): An Agg package sent... True 
+0:4:19.841796889 DEBUG (4): epoch= 5 node= 4 to= 1 PSR= 241d1bf6e6c436ac13274520cf57ad7246772ec602d23c983391e8c24dd39d17 
+0:4:19.841796899 DEBUG (4): epoch= 5 node= 4 to= 1 bytes= 41 
+0:4:19.845764171 DEBUG (1): receiveAggTask(): PSR of epoch 5 from child 4 merged 
+0:4:19.845932007 DEBUG (4): An Agg package sent... True 
+0:4:19.902343792 DEBUG (1): NodeID= 1 : EpochTimer fired, epoch= 5 , depth= 1 
+0:4:19.902343792 DEBUG (1): epoch= 5 node= 1 depth= 1 parent= 0 measurement= 68 
+0:4:19.943359417 DEBUG (1): epoch= 5 node= 1 to= 0 PSR= 410fa04f88195e40822f443660e6eab05ed11c9b64bc7194d2164f9c7fb0d9c7 
+0:4:19.943359427 DEBUG (1): epoch= 5 node= 1 to= 0 bytes= 41 
+0:4:19.954696651 DEBUG (0): receiveAggTask(): PSR of epoch 5 from child 1 merged 
+0:4:19.954864487 DEBUG (1): An Agg package sent... True 
+0:4:20.000000038 DEBUG (0): 
+ ##################################### 
+0:4:20.000000038 DEBUG (0): #######   EPOCH   5    ############## 
+0:4:20.000000038 DEBUG (0): #####################################
+0:4:20.000000038 DEBUG (0): NodeID= 0 : EpochTimer fired, epoch= 5 , depth= 0 
+0:4:20.000000038 DEBUG (0): epoch= 5 node= 0 depth= 0 parent= 0 measurement= 48 
+0:4:20.000000038 DEBUG (0): EPOCH 5 : final PSR_t = 37bf5f5a51792b00b11039b2fdf4df76aa8f481135eb56b7c312b3cdafaa90ce 
+0:4:20.000000038 DEBUG (0): EPOCH 5 : decrypted fields: sumSq= 23825 , sum= 363 , count= 6 | participants (6): 0 1 2 4 5 7 
+0:4:20.000000038 DEBUG (0): EPOCH 5 : SECURE VARIANCE = 310.58 (sum= 363 , sumSq= 23825 , count= 6)  [integrity OK] 
+0:5:9.707031323 DEBUG (5): NodeID= 5 : EpochTimer fired, epoch= 6 , depth= 3 
+0:5:9.707031323 DEBUG (5): epoch= 6 node= 5 depth= 3 parent= 4 measurement= 52 
+0:5:9.721679760 DEBUG (5): epoch= 6 node= 5 to= 4 PSR= 273a2d5325a49e4340656af19cfc8b844525703179354322c40b67df52445bac 
+0:5:9.721679770 DEBUG (5): epoch= 6 node= 5 to= 4 bytes= 41 
+0:5:9.727935847 DEBUG (4): receiveAggTask(): PSR of epoch 6 from child 5 merged 
+0:5:9.728103683 DEBUG (5): An Agg package sent... True 
+0:5:9.804687514 DEBUG (4): NodeID= 4 : EpochTimer fired, epoch= 6 , depth= 2 
+0:5:9.804687514 DEBUG (4): epoch= 6 node= 4 depth= 2 parent= 1 measurement= 94 
+0:5:9.804687537 DEBUG (7): NodeID= 7 : EpochTimer fired, epoch= 6 , depth= 2 
+0:5:9.804687537 DEBUG (7): epoch= 6 node= 7 depth= 2 parent= 1 measurement= 57 
+0:5:9.804687556 DEBUG (2): NodeID= 2 : EpochTimer fired, epoch= 6 , depth= 2 
+0:5:9.804687556 DEBUG (2): epoch= 6 node= 2 depth= 2 parent= 1 measurement= 36 
+0:5:9.809570349 DEBUG (7): epoch= 6 node= 7 to= 1 PSR= 4dbb97565ac905d0b0394e2dfdc50237e168afbb5a9c49234798b63d71310d63 
+0:5:9.809570359 DEBUG (7): epoch= 6 node= 7 to= 1 bytes= 41 
+0:5:9.815231347 DEBUG (1): receiveAggTask(): PSR of epoch 6 from child 7 merged 
+0:5:9.815399183 DEBUG (7): An Agg package sent... True 
+0:5:9.833984389 DEBUG (4): epoch= 6 node= 4 to= 1 PSR= 0d955c51d98e9997c8c52ab938edd8acfb95a70e8391fa972ab276673211ffb1 
+0:5:9.833984399 DEBUG (4): epoch= 6 node= 4 to= 1 bytes= 41 
+0:5:9.840347287 DEBUG (1): receiveAggTask(): PSR of epoch 6 from child 4 merged 
+0:5:9.840515123 DEBUG (4): An Agg package sent... True 
+0:5:9.846679743 DEBUG (2): epoch= 6 node= 2 to= 1 PSR= 4663dc72a5511995e9e4ce806de8394d6d0272ed6703c7685aa61f9e43544411 
+0:5:9.846679753 DEBUG (2): epoch= 6 node= 2 to= 1 bytes= 41 
+0:5:9.857162480 DEBUG (2): An Agg package sent... True 
+0:5:9.902343792 DEBUG (1): NodeID= 1 : EpochTimer fired, epoch= 6 , depth= 1 
+0:5:9.902343792 DEBUG (1): epoch= 6 node= 1 depth= 1 parent= 0 measurement= 73 
+0:5:9.923828167 DEBUG (1): epoch= 6 node= 1 to= 0 PSR= 06bc228846e748b6e1ef67a620ea4fa1f961f7faea877123b39ba5207e67b871 
+0:5:9.923828177 DEBUG (1): epoch= 6 node= 1 to= 0 bytes= 41 
+0:5:9.933395392 DEBUG (0): receiveAggTask(): PSR of epoch 6 from child 1 merged 
+0:5:9.933563228 DEBUG (1): An Agg package sent... True 
+0:5:10.000000038 DEBUG (0): 
+ ##################################### 
+0:5:10.000000038 DEBUG (0): #######   EPOCH   6    ############## 
+0:5:10.000000038 DEBUG (0): #####################################
+0:5:10.000000038 DEBUG (0): NodeID= 0 : EpochTimer fired, epoch= 6 , depth= 0 
+0:5:10.000000038 DEBUG (0): epoch= 6 node= 0 depth= 0 parent= 0 measurement= 38 
+0:5:10.000000038 DEBUG (0): EPOCH 6 : final PSR_t = 2d45c4573678a70b82361a060491a8965efdb3651d33f1da36094858195cc6ad 
+0:5:10.000000038 DEBUG (0): EPOCH 6 : decrypted fields: sumSq= 21562 , sum= 314 , count= 5 | participants (5): 0 1 4 5 7 
+0:5:10.000000038 DEBUG (0): EPOCH 6 : SECURE VARIANCE = 368.56 (sum= 314 , sumSq= 21562 , count= 5)  [integrity OK] 
+0:5:59.707031323 DEBUG (5): NodeID= 5 : EpochTimer fired, epoch= 7 , depth= 3 
+0:5:59.707031323 DEBUG (5): epoch= 7 node= 5 depth= 3 parent= 4 measurement= 48 
+0:5:59.720703198 DEBUG (5): epoch= 7 node= 5 to= 4 PSR= 07d313c4864c93aa7e9440f68ec971b62544259fff69882a1d5dda282e896aac 
+0:5:59.720703208 DEBUG (5): epoch= 7 node= 5 to= 4 bytes= 41 
+0:5:59.725189275 DEBUG (4): receiveAggTask(): PSR of epoch 7 from child 5 merged 
+0:5:59.725357111 DEBUG (5): An Agg package sent... True 
+0:5:59.804687514 DEBUG (4): NodeID= 4 : EpochTimer fired, epoch= 7 , depth= 2 
+0:5:59.804687514 DEBUG (4): epoch= 7 node= 4 depth= 2 parent= 1 measurement= 77 
+0:5:59.804687537 DEBUG (7): NodeID= 7 : EpochTimer fired, epoch= 7 , depth= 2 
+0:5:59.804687537 DEBUG (7): epoch= 7 node= 7 depth= 2 parent= 1 measurement= 46 
+0:5:59.804687556 DEBUG (2): NodeID= 2 : EpochTimer fired, epoch= 7 , depth= 2 
+0:5:59.804687556 DEBUG (2): epoch= 7 node= 2 depth= 2 parent= 1 measurement= 41 
+0:5:59.814453139 DEBUG (4): epoch= 7 node= 4 to= 1 PSR= 337e93812ef7bdb12577bca6b368cc7ae2a300b285bcc515b499cee0b1b5a358 
+0:5:59.814453149 DEBUG (4): epoch= 7 node= 4 to= 1 bytes= 41 
+0:5:59.823715190 DEBUG (1): receiveAggTask(): PSR of epoch 7 from child 4 merged 
+0:5:59.823883026 DEBUG (4): An Agg package sent... True 
+0:5:59.833007849 DEBUG (7): epoch= 7 node= 7 to= 1 PSR= 1023bf276c2fb8ea039366e9ab1a6b0fc3b54808ab2a128f04fb7339bc81c94c 
+0:5:59.833007859 DEBUG (7): epoch= 7 node= 7 to= 1 bytes= 41 
+0:5:59.833007868 DEBUG (2): epoch= 7 node= 2 to= 1 PSR= 35a3418ebdc3a21c364d363c988daa8a3c278f65f266e5b5bf6bd80d3e91cb17 
+0:5:59.833007878 DEBUG (2): epoch= 7 node= 2 to= 1 bytes= 41 
+0:5:59.841598537 DEBUG (1): receiveAggTask(): PSR of epoch 7 from child 2 merged 
+0:5:59.841766372 DEBUG (2): An Agg package sent... True 
+0:5:59.844146720 DEBUG (1): receiveAggTask(): PSR of epoch 7 from child 7 merged 
+0:5:59.844314556 DEBUG (7): An Agg package sent... True 
+0:5:59.902343792 DEBUG (1): NodeID= 1 : EpochTimer fired, epoch= 7 , depth= 1 
+0:5:59.902343792 DEBUG (1): epoch= 7 node= 1 depth= 1 parent= 0 measurement= 90 
+0:5:59.904296917 DEBUG (1): epoch= 7 node= 1 to= 0 PSR= 4989f62807ca902332a433e7a1eaad7a69d0138777d84f02c056ca38d095da95 
+0:5:59.904296927 DEBUG (1): epoch= 7 node= 1 to= 0 bytes= 41 
+0:5:59.913696296 DEBUG (0): receiveAggTask(): PSR of epoch 7 from child 1 merged 
+0:5:59.913864132 DEBUG (1): An Agg package sent... True 
+0:6:0.000000038 DEBUG (0): 
+ ##################################### 
+0:6:0.000000038 DEBUG (0): #######   EPOCH   7    ############## 
+0:6:0.000000038 DEBUG (0): #####################################
+0:6:0.000000038 DEBUG (0): NodeID= 0 : EpochTimer fired, epoch= 7 , depth= 0 
+0:6:0.000000038 DEBUG (0): epoch= 7 node= 0 depth= 0 parent= 0 measurement= 38 
+0:6:0.000000038 DEBUG (0): EPOCH 7 : final PSR_t = 12055276128fa4247bb46b459d2bdc1fcdc710d386ec2e33656409c0ab1d6b63 
+0:6:0.000000038 DEBUG (0): EPOCH 7 : decrypted fields: sumSq= 21574 , sum= 340 , count= 6 | participants (6): 0 1 2 4 5 7 
+0:6:0.000000038 DEBUG (0): EPOCH 7 : SECURE VARIANCE = 384.56 (sum= 340 , sumSq= 21574 , count= 6)  [integrity OK] 
+0:6:49.707031323 DEBUG (5): NodeID= 5 : EpochTimer fired, epoch= 8 , depth= 3 
+0:6:49.707031323 DEBUG (5): epoch= 8 node= 5 depth= 3 parent= 4 measurement= 54 
+0:6:49.750000073 DEBUG (5): epoch= 8 node= 5 to= 4 PSR= 10e7fe900556a61b831e0605d5d39eb5a3524c1a0a2d9ee2a13f45cd1a22e27c 
+0:6:49.750000083 DEBUG (5): epoch= 8 node= 5 to= 4 bytes= 41 
+0:6:49.753662181 DEBUG (4): receiveAggTask(): PSR of epoch 8 from child 5 merged 
+0:6:49.753830016 DEBUG (5): An Agg package sent... True 
+0:6:49.804687514 DEBUG (4): NodeID= 4 : EpochTimer fired, epoch= 8 , depth= 2 
+0:6:49.804687514 DEBUG (4): epoch= 8 node= 4 depth= 2 parent= 1 measurement= 66 
+0:6:49.804687537 DEBUG (7): NodeID= 7 : EpochTimer fired, epoch= 8 , depth= 2 
+0:6:49.804687537 DEBUG (7): epoch= 8 node= 7 depth= 2 parent= 1 measurement= 39 
+0:6:49.804687556 DEBUG (2): NodeID= 2 : EpochTimer fired, epoch= 8 , depth= 2 
+0:6:49.804687556 DEBUG (2): epoch= 8 node= 2 depth= 2 parent= 1 measurement= 48 
+0:6:49.823242202 DEBUG (4): epoch= 8 node= 4 to= 1 PSR= 11301f1fdd3b4ad61523c5ad3a4acd25079dba0dd6141d94900cd3da586f95ac 
+0:6:49.823242212 DEBUG (4): epoch= 8 node= 4 to= 1 bytes= 41 
+0:6:49.828552239 DEBUG (4): An Agg package sent... True 
+0:6:49.832031306 DEBUG (2): epoch= 8 node= 2 to= 1 PSR= 30fe47a3683f42f7b3bedcfbf3bf8189575a8b9c350b913388255ea7b1afe543 
+0:6:49.832031316 DEBUG (2): epoch= 8 node= 2 to= 1 bytes= 41 
+0:6:49.833007849 DEBUG (7): epoch= 8 node= 7 to= 1 PSR= 2232cb48107f53fa3a4f80653b7f1f2b6cd2d20218d54e7a53af48cea335a87d 
+0:6:49.833007859 DEBUG (7): epoch= 8 node= 7 to= 1 bytes= 41 
+0:6:49.840454115 DEBUG (1): receiveAggTask(): PSR of epoch 8 from child 7 merged 
+0:6:49.840621951 DEBUG (7): An Agg package sent... True 
+0:6:49.844207769 DEBUG (1): receiveAggTask(): PSR of epoch 8 from child 2 merged 
+0:6:49.844375604 DEBUG (2): An Agg package sent... True 
+0:6:49.902343792 DEBUG (1): NodeID= 1 : EpochTimer fired, epoch= 8 , depth= 1 
+0:6:49.902343792 DEBUG (1): epoch= 8 node= 1 depth= 1 parent= 0 measurement= 76 
+0:6:49.947265667 DEBUG (1): epoch= 8 node= 1 to= 0 PSR= 2767050d3fecfc06f64e3c73c88f6376defeb2f98e14f06a7ac701999fd8c18b 
+0:6:49.947265677 DEBUG (1): epoch= 8 node= 1 to= 0 bytes= 41 
+0:6:49.957595827 DEBUG (0): receiveAggTask(): PSR of epoch 8 from child 1 merged 
+0:6:49.957763663 DEBUG (1): An Agg package sent... True 
+0:6:50.000000038 DEBUG (0): 
+ ##################################### 
+0:6:50.000000038 DEBUG (0): #######   EPOCH   8    ############## 
+0:6:50.000000038 DEBUG (0): #####################################
+0:6:50.000000038 DEBUG (0): NodeID= 0 : EpochTimer fired, epoch= 8 , depth= 0 
+0:6:50.000000038 DEBUG (0): epoch= 8 node= 0 depth= 0 parent= 0 measurement= 47 
+0:6:50.000000038 DEBUG (0): EPOCH 8 : final PSR_t = 4a8ed473611b28cbbcfae4d8054864295278a81e2e4924745f4ebc57b9e186fc 
+0:6:50.000000038 DEBUG (0): EPOCH 8 : decrypted fields: sumSq= 11810 , sum= 210 , count= 4 | participants (4): 0 1 2 7 
+0:6:50.000000038 DEBUG (0): EPOCH 8 : SECURE VARIANCE = 196.25 (sum= 210 , sumSq= 11810 , count= 4)  [integrity OK] 
+0:7:39.707031323 DEBUG (5): NodeID= 5 : EpochTimer fired, epoch= 9 , depth= 3 
+0:7:39.707031323 DEBUG (5): epoch= 9 node= 5 depth= 3 parent= 4 measurement= 54 
+0:7:39.750976635 DEBUG (5): epoch= 9 node= 5 to= 4 PSR= 1e0765eff8f948118b48874c494dac5839fb3992676a9fb7444b3a1984856d87 
+0:7:39.750976645 DEBUG (5): epoch= 9 node= 5 to= 4 bytes= 41 
+0:7:39.763137839 DEBUG (4): receiveAggTask(): PSR of epoch 9 from child 5 merged 
+0:7:39.763305675 DEBUG (5): An Agg package sent... True 
+0:7:39.804687514 DEBUG (4): NodeID= 4 : EpochTimer fired, epoch= 9 , depth= 2 
+0:7:39.804687514 DEBUG (4): epoch= 9 node= 4 depth= 2 parent= 1 measurement= 80 
+0:7:39.804687537 DEBUG (7): NodeID= 7 : EpochTimer fired, epoch= 9 , depth= 2 
+0:7:39.804687537 DEBUG (7): epoch= 9 node= 7 depth= 2 parent= 1 measurement= 36 
+0:7:39.804687556 DEBUG (2): NodeID= 2 : EpochTimer fired, epoch= 9 , depth= 2 
+0:7:39.804687556 DEBUG (2): epoch= 9 node= 2 depth= 2 parent= 1 measurement= 59 
+0:7:39.806640681 DEBUG (2): epoch= 9 node= 2 to= 1 PSR= 4688cf154fe9ed296b4044bc56a722c9db4e4b83f0df1f9b264685d6a1a43988 
+0:7:39.806640691 DEBUG (2): epoch= 9 node= 2 to= 1 bytes= 41 
+0:7:39.814315827 DEBUG (1): receiveAggTask(): PSR of epoch 9 from child 2 merged 
+0:7:39.814483663 DEBUG (2): An Agg package sent... True 
+0:7:39.820312537 DEBUG (7): epoch= 9 node= 7 to= 1 PSR= 20cd938734eaecc598aa6b123ff2dcfced072a98cd2cf115fce37de03b1b85db 
+0:7:39.820312547 DEBUG (7): epoch= 9 node= 7 to= 1 bytes= 41 
+0:7:39.831787099 DEBUG (1): receiveAggTask(): PSR of epoch 9 from child 7 merged 
+0:7:39.831954935 DEBUG (7): An Agg package sent... True 
+0:7:39.842773452 DEBUG (4): epoch= 9 node= 4 to= 1 PSR= 4139ef2335b1706609be08632ed20cb9e4393eb780b50d27c8ebcd72650203ba 
+0:7:39.842773462 DEBUG (4): epoch= 9 node= 4 to= 1 bytes= 41 
+0:7:39.847045908 DEBUG (1): receiveAggTask(): PSR of epoch 9 from child 4 merged 
+0:7:39.847213743 DEBUG (4): An Agg package sent... True 
+0:7:39.902343792 DEBUG (1): NodeID= 1 : EpochTimer fired, epoch= 9 , depth= 1 
+0:7:39.902343792 DEBUG (1): epoch= 9 node= 1 depth= 1 parent= 0 measurement= 85 
+0:7:39.923828167 DEBUG (1): epoch= 9 node= 1 to= 0 PSR= 19f18e03428386e61fcfcb12ce6c17d2c1c1e80f51726acd934788d75715790b 
+0:7:39.923828177 DEBUG (1): epoch= 9 node= 1 to= 0 bytes= 41 
+0:7:39.929702786 DEBUG (0): receiveAggTask(): PSR of epoch 9 from child 1 merged 
+0:7:39.929870622 DEBUG (1): An Agg package sent... True 
+0:7:40.000000038 DEBUG (0): 
+ ##################################### 
+0:7:40.000000038 DEBUG (0): #######   EPOCH   9    ############## 
+0:7:40.000000038 DEBUG (0): #####################################
+0:7:40.000000038 DEBUG (0): NodeID= 0 : EpochTimer fired, epoch= 9 , depth= 0 
+0:7:40.000000038 DEBUG (0): epoch= 9 node= 0 depth= 0 parent= 0 measurement= 48 
+0:7:40.000000038 DEBUG (0): EPOCH 9 : final PSR_t = 18aa9320265979ccd030673e31d27252a9b8d7a09f34e3e6b4ca0650a0cb280a 
+0:7:40.000000038 DEBUG (0): EPOCH 9 : decrypted fields: sumSq= 23622 , sum= 362 , count= 6 | participants (6): 0 1 2 4 5 7 
+0:7:40.000000038 DEBUG (0): EPOCH 9 : SECURE VARIANCE = 296.89 (sum= 362 , sumSq= 23622 , count= 6)  [integrity OK] 
+0:8:29.707031323 DEBUG (5): NodeID= 5 : EpochTimer fired, epoch= 10 , depth= 3 
+0:8:29.707031323 DEBUG (5): epoch= 10 node= 5 depth= 3 parent= 4 measurement= 48 
+0:8:29.748046948 DEBUG (5): epoch= 10 node= 5 to= 4 PSR= 2e858a04b146fc6d6b4dbe768ef80a7dd3e961e2681e226bc9dae3bc91ae2221 
+0:8:29.748046958 DEBUG (5): epoch= 10 node= 5 to= 4 bytes= 41 
+0:8:29.751815867 DEBUG (4): receiveAggTask(): PSR of epoch 10 from child 5 merged 
+0:8:29.751983702 DEBUG (5): An Agg package sent... True 
+0:8:29.804687514 DEBUG (4): NodeID= 4 : EpochTimer fired, epoch= 10 , depth= 2 
+0:8:29.804687514 DEBUG (4): epoch= 10 node= 4 depth= 2 parent= 1 measurement= 68 
+0:8:29.804687537 DEBUG (7): NodeID= 7 : EpochTimer fired, epoch= 10 , depth= 2 
+0:8:29.804687537 DEBUG (7): epoch= 10 node= 7 depth= 2 parent= 1 measurement= 44 
+0:8:29.804687556 DEBUG (2): NodeID= 2 : EpochTimer fired, epoch= 10 , depth= 2 
+0:8:29.804687556 DEBUG (2): epoch= 10 node= 2 depth= 2 parent= 1 measurement= 72 
+0:8:29.810546931 DEBUG (2): epoch= 10 node= 2 to= 1 PSR= 50065ee413ac4994e50a4fa50231f08142cfd813435dc480dac664fc8916feb8 
+0:8:29.810546941 DEBUG (2): epoch= 10 node= 2 to= 1 bytes= 41 
+0:8:29.815429702 DEBUG (4): epoch= 10 node= 4 to= 1 PSR= 39fd9ccdc8b307862017b5026fa7bbc0cca168934af7703cc698cc4ea8b6c433 
+0:8:29.815429712 DEBUG (4): epoch= 10 node= 4 to= 1 bytes= 41 
+0:8:29.819732678 DEBUG (2): An Agg package sent... True 
+0:8:29.820312496 DEBUG (4): An Agg package sent... True 
+0:8:29.845703162 DEBUG (7): epoch= 10 node= 7 to= 1 PSR= 442b0b5386db693190a61fb2979aeeb2c3acf57321b944a2969147b2e53ac6c0 
+0:8:29.845703172 DEBUG (7): epoch= 10 node= 7 to= 1 bytes= 41 
+0:8:29.849105872 DEBUG (1): receiveAggTask(): PSR of epoch 10 from child 7 merged 
+0:8:29.849273708 DEBUG (7): An Agg package sent... True 
+0:8:29.902343792 DEBUG (1): NodeID= 1 : EpochTimer fired, epoch= 10 , depth= 1 
+0:8:29.902343792 DEBUG (1): epoch= 10 node= 1 depth= 1 parent= 0 measurement= 68 
+0:8:29.927734417 DEBUG (1): epoch= 10 node= 1 to= 0 PSR= 3a692d011941b9e051e429f436ac6ba62bc437eef487854f26393df38f6aaf09 
+0:8:29.927734427 DEBUG (1): epoch= 10 node= 1 to= 0 bytes= 41 
+0:8:29.933090241 DEBUG (0): receiveAggTask(): PSR of epoch 10 from child 1 merged 
+0:8:29.933258076 DEBUG (1): An Agg package sent... True 
+0:8:30.000000038 DEBUG (0): 
+ ##################################### 
+0:8:30.000000038 DEBUG (0): #######   EPOCH   10    ############## 
+0:8:30.000000038 DEBUG (0): #####################################
+0:8:30.000000038 DEBUG (0): NodeID= 0 : EpochTimer fired, epoch= 10 , depth= 0 
+0:8:30.000000038 DEBUG (0): epoch= 10 node= 0 depth= 0 parent= 0 measurement= 47 
+0:8:30.000000038 DEBUG (0): EPOCH 10 : final PSR_t = 2283fa3b0a86862d16322cef78ca56fc2142899420e6c567acd745e3f02ec2b6 
+0:8:30.000000038 DEBUG (0): EPOCH 10 : decrypted fields: sumSq= 8769 , sum= 159 , count= 3 | participants (3): 0 1 7 
+0:8:30.000000038 DEBUG (0): EPOCH 10 : SECURE VARIANCE = 114.00 (sum= 159 , sumSq= 8769 , count= 3)  [integrity OK] 
+0:9:19.707031323 DEBUG (5): NodeID= 5 : EpochTimer fired, epoch= 11 , depth= 3 
+0:9:19.707031323 DEBUG (5): epoch= 11 node= 5 depth= 3 parent= 4 measurement= 49 
+0:9:19.742187573 DEBUG (5): epoch= 11 node= 5 to= 4 PSR= 40762ce646e5e6117a723d4cddd5fb24533ca94a12506df90d9ce99a06786ed3 
+0:9:19.742187583 DEBUG (5): epoch= 11 node= 5 to= 4 bytes= 41 
+0:9:19.747161929 DEBUG (4): receiveAggTask(): PSR of epoch 11 from child 5 merged 
+0:9:19.747329765 DEBUG (5): An Agg package sent... True 
+0:9:19.804687514 DEBUG (4): NodeID= 4 : EpochTimer fired, epoch= 11 , depth= 2 
+0:9:19.804687514 DEBUG (4): epoch= 11 node= 4 depth= 2 parent= 1 measurement= 63 
+0:9:19.804687537 DEBUG (7): NodeID= 7 : EpochTimer fired, epoch= 11 , depth= 2 
+0:9:19.804687537 DEBUG (7): epoch= 11 node= 7 depth= 2 parent= 1 measurement= 51 
+0:9:19.804687556 DEBUG (2): NodeID= 2 : EpochTimer fired, epoch= 11 , depth= 2 
+0:9:19.804687556 DEBUG (2): epoch= 11 node= 2 depth= 2 parent= 1 measurement= 74 
+0:9:19.816406264 DEBUG (4): epoch= 11 node= 4 to= 1 PSR= 37429ff9fec4031283bee4bddffa3cd81291e0c04de265ac7c72acf5ff965456 
+0:9:19.816406274 DEBUG (4): epoch= 11 node= 4 to= 1 bytes= 41 
+0:9:19.820922859 DEBUG (1): receiveAggTask(): PSR of epoch 11 from child 4 merged 
+0:9:19.821090695 DEBUG (4): An Agg package sent... True 
+0:9:19.827148474 DEBUG (7): epoch= 11 node= 7 to= 1 PSR= 0c20ca709173d02aeb7e168e6860a20cec8e0dc875f12604746b5dc8e8321cdb 
+0:9:19.827148484 DEBUG (7): epoch= 11 node= 7 to= 1 bytes= 41 
+0:9:19.830184976 DEBUG (1): receiveAggTask(): PSR of epoch 11 from child 7 merged 
+0:9:19.830352811 DEBUG (7): An Agg package sent... True 
+0:9:19.840820368 DEBUG (2): epoch= 11 node= 2 to= 1 PSR= 13f372369385e15f9368972f473bfa1709ee05a27c5734ce029c2a61e9176ea5 
+0:9:19.840820378 DEBUG (2): epoch= 11 node= 2 to= 1 bytes= 41 
+0:9:19.847076455 DEBUG (1): receiveAggTask(): PSR of epoch 11 from child 2 merged 
+0:9:19.847244291 DEBUG (2): An Agg package sent... True 
+0:9:19.902343792 DEBUG (1): NodeID= 1 : EpochTimer fired, epoch= 11 , depth= 1 
+0:9:19.902343792 DEBUG (1): epoch= 11 node= 1 depth= 1 parent= 0 measurement= 67 
+0:9:19.909179729 DEBUG (1): epoch= 11 node= 1 to= 0 PSR= 28f39dbfc00de95744447d650549c679353abff6ccd909af9b25d410acbce6a1 
+0:9:19.909179739 DEBUG (1): epoch= 11 node= 1 to= 0 bytes= 41 
+0:9:19.918640143 DEBUG (0): receiveAggTask(): PSR of epoch 11 from child 1 merged 
+0:9:19.918807979 DEBUG (1): An Agg package sent... True 
+0:9:20.000000038 DEBUG (0): 
+ ##################################### 
+0:9:20.000000038 DEBUG (0): #######   EPOCH   11    ############## 
+0:9:20.000000038 DEBUG (0): #####################################
+0:9:20.000000038 DEBUG (0): NodeID= 0 : EpochTimer fired, epoch= 11 , depth= 0 
+0:9:20.000000038 DEBUG (0): epoch= 11 node= 0 depth= 0 parent= 0 measurement= 44 
+0:9:20.000000038 DEBUG (0): EPOCH 11 : final PSR_t = 352d75cb8cddf719fc7fdf4d38a1d38bd2787f56dcec40c8785e542e5cee3b04 
+0:9:20.000000038 DEBUG (0): EPOCH 11 : decrypted fields: sumSq= 20872 , sum= 348 , count= 6 | participants (6): 0 1 2 4 5 7 
+0:9:20.000000038 DEBUG (0): EPOCH 11 : SECURE VARIANCE = 114.67 (sum= 348 , sumSq= 20872 , count= 6)  [integrity OK] 
+0:10:9.707031323 DEBUG (5): NodeID= 5 : EpochTimer fired, epoch= 12 , depth= 3 
+0:10:9.707031323 DEBUG (5): epoch= 12 node= 5 depth= 3 parent= 4 measurement= 50 
+0:10:9.722656323 DEBUG (5): epoch= 12 node= 5 to= 4 PSR= 4718d5055be78424767eb427d9f3933cea3dde7f97176743d831bcc74cf3abea 
+0:10:9.722656333 DEBUG (5): epoch= 12 node= 5 to= 4 bytes= 41 
+0:10:9.731353802 DEBUG (4): receiveAggTask(): PSR of epoch 12 from child 5 merged 
+0:10:9.731521637 DEBUG (5): An Agg package sent... True 
+0:10:9.804687514 DEBUG (4): NodeID= 4 : EpochTimer fired, epoch= 12 , depth= 2 
+0:10:9.804687514 DEBUG (4): epoch= 12 node= 4 depth= 2 parent= 1 measurement= 48 
+0:10:9.804687537 DEBUG (7): NodeID= 7 : EpochTimer fired, epoch= 12 , depth= 2 
+0:10:9.804687537 DEBUG (7): epoch= 12 node= 7 depth= 2 parent= 1 measurement= 61 
+0:10:9.804687556 DEBUG (2): NodeID= 2 : EpochTimer fired, epoch= 12 , depth= 2 
+0:10:9.804687556 DEBUG (2): epoch= 12 node= 2 depth= 2 parent= 1 measurement= 75 
+0:10:9.806640639 DEBUG (4): epoch= 12 node= 4 to= 1 PSR= 430c411f113244eb4f01b2c5007b55970e69cd5adfecc4d2e105663be550e17a 
+0:10:9.806640649 DEBUG (4): epoch= 12 node= 4 to= 1 bytes= 41 
+0:10:9.811279304 DEBUG (1): receiveAggTask(): PSR of epoch 12 from child 4 merged 
+0:10:9.811447140 DEBUG (4): An Agg package sent... True 
+0:10:9.833984412 DEBUG (7): epoch= 12 node= 7 to= 1 PSR= 51f79624bc79bdc9dfa70b6697fcd5e5dc99f8fe0cbc2d003f7c29f5bda8f0f0 
+0:10:9.833984422 DEBUG (7): epoch= 12 node= 7 to= 1 bytes= 41 
+0:10:9.843994139 DEBUG (1): receiveAggTask(): PSR of epoch 12 from child 7 merged 
+0:10:9.844161975 DEBUG (7): An Agg package sent... True 
+0:10:9.850585993 DEBUG (2): epoch= 12 node= 2 to= 1 PSR= 0992553ecec3b48d02750b9eb4bd46637defb8c006cae0501c3ae494b2bb8203 
+0:10:9.850586003 DEBUG (2): epoch= 12 node= 2 to= 1 bytes= 41 
+0:10:9.856887857 DEBUG (1): receiveAggTask(): PSR of epoch 12 from child 2 merged 
+0:10:9.857055692 DEBUG (2): An Agg package sent... True 
+0:10:9.902343792 DEBUG (1): NodeID= 1 : EpochTimer fired, epoch= 12 , depth= 1 
+0:10:9.902343792 DEBUG (1): epoch= 12 node= 1 depth= 1 parent= 0 measurement= 70 
+0:10:9.902343802 DEBUG (1): epoch= 12 node= 1 to= 0 PSR= 56620b68c45c3ea54f5d66ef33241c9e9b04b61b28bbc58375e8d91d8f5659bb 
+0:10:9.902343812 DEBUG (1): epoch= 12 node= 1 to= 0 bytes= 41 
+0:10:9.913696295 DEBUG (0): receiveAggTask(): PSR of epoch 12 from child 1 merged 
+0:10:9.913864130 DEBUG (1): An Agg package sent... True 
+0:10:10.000000038 DEBUG (0): 
+ ##################################### 
+0:10:10.000000038 DEBUG (0): #######   EPOCH   12    ############## 
+0:10:10.000000038 DEBUG (0): #####################################
+0:10:10.000000038 DEBUG (0): NodeID= 0 : EpochTimer fired, epoch= 12 , depth= 0 
+0:10:10.000000038 DEBUG (0): epoch= 12 node= 0 depth= 0 parent= 0 measurement= 43 
+0:10:10.000000038 DEBUG (0): EPOCH 12 : final PSR_t = 00f0fea549d2f4d0bad9c575f8f5af82463aace716706ffb87d32c2450e9613d 
+0:10:10.000000038 DEBUG (0): EPOCH 12 : decrypted fields: sumSq= 20899 , sum= 347 , count= 6 | participants (6): 0 1 2 4 5 7 
+0:10:10.000000038 DEBUG (0): EPOCH 12 : SECURE VARIANCE = 138.47 (sum= 347 , sumSq= 20899 , count= 6)  [integrity OK] 
+0:10:59.707031323 DEBUG (5): NodeID= 5 : EpochTimer fired, epoch= 13 , depth= 3 
+0:10:59.707031323 DEBUG (5): epoch= 13 node= 5 depth= 3 parent= 4 measurement= 39 
+0:10:59.748046948 DEBUG (5): epoch= 13 node= 5 to= 4 PSR= 23c966b75adb3e61a6bb94076bf3bcec9a01529a1b7671fbd2287df0654a958a 
+0:10:59.748046958 DEBUG (5): epoch= 13 node= 5 to= 4 bytes= 41 
+0:10:59.754196224 DEBUG (4): receiveAggTask(): PSR of epoch 13 from child 5 merged 
+0:10:59.754364059 DEBUG (5): An Agg package sent... True 
+0:10:59.804687514 DEBUG (4): NodeID= 4 : EpochTimer fired, epoch= 13 , depth= 2 
+0:10:59.804687514 DEBUG (4): epoch= 13 node= 4 depth= 2 parent= 1 measurement= 59 
+0:10:59.804687537 DEBUG (7): NodeID= 7 : EpochTimer fired, epoch= 13 , depth= 2 
+0:10:59.804687537 DEBUG (7): epoch= 13 node= 7 depth= 2 parent= 1 measurement= 60 
+0:10:59.804687556 DEBUG (2): NodeID= 2 : EpochTimer fired, epoch= 13 , depth= 2 
+0:10:59.804687556 DEBUG (2): epoch= 13 node= 2 depth= 2 parent= 1 measurement= 86 
+0:10:59.817382827 DEBUG (4): epoch= 13 node= 4 to= 1 PSR= 234b0a6f07c1a31042e13114f6a79d45bed8caa77de7039a69b95341afd888df 
+0:10:59.817382837 DEBUG (4): epoch= 13 node= 4 to= 1 bytes= 41 
+0:10:59.822265662 DEBUG (7): epoch= 13 node= 7 to= 1 PSR= 1cea3b9c57b5c7a3114aa94db47c89979fb5707bfbddf8b7bb0463732b09e858 
+0:10:59.822265672 DEBUG (7): epoch= 13 node= 7 to= 1 bytes= 41 
+0:10:59.823562620 DEBUG (1): receiveAggTask(): PSR of epoch 13 from child 4 merged 
+0:10:59.823730456 DEBUG (4): An Agg package sent... True 
+0:10:59.828796405 DEBUG (1): receiveAggTask(): PSR of epoch 13 from child 7 merged 
+0:10:59.828964241 DEBUG (7): An Agg package sent... True 
+0:10:59.834960993 DEBUG (2): epoch= 13 node= 2 to= 1 PSR= 4b2714569ceb1bceb0ccc82c2a07090e53cb1ecfa796ae6bc089fd5b28c78061 
+0:10:59.834961003 DEBUG (2): epoch= 13 node= 2 to= 1 bytes= 41 
+0:10:59.844635029 DEBUG (1): receiveAggTask(): PSR of epoch 13 from child 2 merged 
+0:10:59.844802865 DEBUG (2): An Agg package sent... True 
+0:10:59.902343792 DEBUG (1): NodeID= 1 : EpochTimer fired, epoch= 13 , depth= 1 
+0:10:59.902343792 DEBUG (1): epoch= 13 node= 1 depth= 1 parent= 0 measurement= 60 
+0:10:59.950195354 DEBUG (1): epoch= 13 node= 1 to= 0 PSR= 4ab454c91851496a6c1f3016d128eb39632333b3a7426f121e8a09e46eba28b6 
+0:10:59.950195364 DEBUG (1): epoch= 13 node= 1 to= 0 bytes= 41 
+0:10:59.960433962 DEBUG (0): receiveAggTask(): PSR of epoch 13 from child 1 merged 
+0:10:59.960601798 DEBUG (1): An Agg package sent... True 
+0:11:0.000000038 DEBUG (0): 
+ ##################################### 
+0:11:0.000000038 DEBUG (0): #######   EPOCH   13    ############## 
+0:11:0.000000038 DEBUG (0): #####################################
+0:11:0.000000038 DEBUG (0): NodeID= 0 : EpochTimer fired, epoch= 13 , depth= 0 
+0:11:0.000000038 DEBUG (0): epoch= 13 node= 0 depth= 0 parent= 0 measurement= 49 
+0:11:0.000000038 DEBUG (0): EPOCH 13 : final PSR_t = 3a38b8535a9cc430068d3cbf50ca3a596fdfddfa790689c44e69d580e93aaaca 
+0:11:0.000000038 DEBUG (0): EPOCH 13 : decrypted fields: sumSq= 21999 , sum= 353 , count= 6 | participants (6): 0 1 2 4 5 7 
+0:11:0.000000038 DEBUG (0): EPOCH 13 : SECURE VARIANCE = 205.14 (sum= 353 , sumSq= 21999 , count= 6)  [integrity OK] 
+0:11:49.707031323 DEBUG (5): NodeID= 5 : EpochTimer fired, epoch= 14 , depth= 3 
+0:11:49.707031323 DEBUG (5): epoch= 14 node= 5 depth= 3 parent= 4 measurement= 33 
+0:11:49.749023510 DEBUG (5): epoch= 14 node= 5 to= 4 PSR= 34c1c126974c6358aafeda61fddfbd55124038409e67f309ce07ad70e07e9aba 
+0:11:49.749023520 DEBUG (5): epoch= 14 node= 5 to= 4 bytes= 41 
+0:11:49.758575476 DEBUG (4): receiveAggTask(): PSR of epoch 14 from child 5 merged 
+0:11:49.758743312 DEBUG (5): An Agg package sent... True 
+0:11:49.804687514 DEBUG (4): NodeID= 4 : EpochTimer fired, epoch= 14 , depth= 2 
+0:11:49.804687514 DEBUG (4): epoch= 14 node= 4 depth= 2 parent= 1 measurement= 71 
+0:11:49.804687537 DEBUG (7): NodeID= 7 : EpochTimer fired, epoch= 14 , depth= 2 
+0:11:49.804687537 DEBUG (7): epoch= 14 node= 7 depth= 2 parent= 1 measurement= 72 
+0:11:49.804687556 DEBUG (2): NodeID= 2 : EpochTimer fired, epoch= 14 , depth= 2 
+0:11:49.804687556 DEBUG (2): epoch= 14 node= 2 depth= 2 parent= 1 measurement= 82 
+0:11:49.810546912 DEBUG (7): epoch= 14 node= 7 to= 1 PSR= 2a1a01ae6451273f8bff155a1cd590bab52ae1636e495d145a9411c0cfb10bae 
+0:11:49.810546922 DEBUG (7): epoch= 14 node= 7 to= 1 bytes= 41 
+0:11:49.816864034 DEBUG (1): receiveAggTask(): PSR of epoch 14 from child 7 merged 
+0:11:49.817031869 DEBUG (7): An Agg package sent... True 
+0:11:49.820312556 DEBUG (2): epoch= 14 node= 2 to= 1 PSR= 420267202f339032b0029d0edc19615f1c32ec92bed10eaf208617343f6653bf 
+0:11:49.820312566 DEBUG (2): epoch= 14 node= 2 to= 1 bytes= 41 
+0:11:49.827133215 DEBUG (1): receiveAggTask(): PSR of epoch 14 from child 2 merged 
+0:11:49.827301051 DEBUG (2): An Agg package sent... True 
+0:11:49.834960952 DEBUG (4): epoch= 14 node= 4 to= 1 PSR= 3a1f3a8500d59f1aaa7495019cbf454a7c63eab50c54430e63f77f8f7b65d883 
+0:11:49.834960962 DEBUG (4): epoch= 14 node= 4 to= 1 bytes= 41 
+0:11:49.840179447 DEBUG (1): receiveAggTask(): PSR of epoch 14 from child 4 merged 
+0:11:49.840347283 DEBUG (4): An Agg package sent... True 
+0:11:49.902343792 DEBUG (1): NodeID= 1 : EpochTimer fired, epoch= 14 , depth= 1 
+0:11:49.902343792 DEBUG (1): epoch= 14 node= 1 depth= 1 parent= 0 measurement= 64 
+0:11:49.949218792 DEBUG (1): epoch= 14 node= 1 to= 0 PSR= 1937675c1d97a1e8f59a4785d114b408fd828546b1b7aa0a428d9a879717c96a 
+0:11:49.949218802 DEBUG (1): epoch= 14 node= 1 to= 0 bytes= 41 
+0:11:49.957229629 DEBUG (0): receiveAggTask(): PSR of epoch 14 from child 1 merged 
+0:11:49.957397465 DEBUG (1): An Agg package sent... True 
+0:11:50.000000038 DEBUG (0): 
+ ##################################### 
+0:11:50.000000038 DEBUG (0): #######   EPOCH   14    ############## 
+0:11:50.000000038 DEBUG (0): #####################################
+0:11:50.000000038 DEBUG (0): NodeID= 0 : EpochTimer fired, epoch= 14 , depth= 0 
+0:11:50.000000038 DEBUG (0): epoch= 14 node= 0 depth= 0 parent= 0 measurement= 51 
+0:11:50.000000038 DEBUG (0): EPOCH 14 : final PSR_t = 14717ee3cef857435688e4d250270483c52b1626cab140c92de01d137e16fbc2 
+0:11:50.000000038 DEBUG (0): EPOCH 14 : decrypted fields: sumSq= 24735 , sum= 373 , count= 6 | participants (6): 0 1 2 4 5 7 
+0:11:50.000000038 DEBUG (0): EPOCH 14 : SECURE VARIANCE = 257.81 (sum= 373 , sumSq= 24735 , count= 6)  [integrity OK] 
+0:12:39.707031323 DEBUG (5): NodeID= 5 : EpochTimer fired, epoch= 15 , depth= 3 
+0:12:39.707031323 DEBUG (5): epoch= 15 node= 5 depth= 3 parent= 4 measurement= 36 
+0:12:39.723632885 DEBUG (5): epoch= 15 node= 5 to= 4 PSR= 30060ae0efe0377ab423649ea809f6a9ca22ce297d5aaaf9c33d1611b7f2844c 
+0:12:39.723632895 DEBUG (5): epoch= 15 node= 5 to= 4 bytes= 41 
+0:12:39.727829048 DEBUG (4): receiveAggTask(): PSR of epoch 15 from child 5 merged 
+0:12:39.727996883 DEBUG (5): An Agg package sent... True 
+0:12:39.804687514 DEBUG (4): NodeID= 4 : EpochTimer fired, epoch= 15 , depth= 2 
+0:12:39.804687514 DEBUG (4): epoch= 15 node= 4 depth= 2 parent= 1 measurement= 73 
+0:12:39.804687537 DEBUG (7): NodeID= 7 : EpochTimer fired, epoch= 15 , depth= 2 
+0:12:39.804687537 DEBUG (7): epoch= 15 node= 7 depth= 2 parent= 1 measurement= 56 
+0:12:39.804687556 DEBUG (2): NodeID= 2 : EpochTimer fired, epoch= 15 , depth= 2 
+0:12:39.804687556 DEBUG (2): epoch= 15 node= 2 depth= 2 parent= 1 measurement= 65 
+0:12:39.833984431 DEBUG (2): epoch= 15 node= 2 to= 1 PSR= 01ed667777ceee84991e2c8328d49883ded34625197d1454b568091590f8d55f 
+0:12:39.833984441 DEBUG (2): epoch= 15 node= 2 to= 1 bytes= 41 
+0:12:39.837783867 DEBUG (1): receiveAggTask(): PSR of epoch 15 from child 2 merged 
+0:12:39.837951703 DEBUG (2): An Agg package sent... True 
+0:12:39.845703139 DEBUG (4): epoch= 15 node= 4 to= 1 PSR= 0a19f3fae4d22d703e8f506833cf7abed2a6371880d45a464e9091465e5ac8d6 
+0:12:39.845703149 DEBUG (4): epoch= 15 node= 4 to= 1 bytes= 41 
+0:12:39.847656287 DEBUG (7): epoch= 15 node= 7 to= 1 PSR= 1777d931609a781a56e07d0fa2811590d5f3b30025c737b3d325c83607e264b4 
+0:12:39.847656297 DEBUG (7): epoch= 15 node= 7 to= 1 bytes= 41 
+0:12:39.851455679 DEBUG (4): An Agg package sent... True 
+0:12:39.852447529 DEBUG (7): An Agg package sent... True 
+0:12:39.902343792 DEBUG (1): NodeID= 1 : EpochTimer fired, epoch= 15 , depth= 1 
+0:12:39.902343792 DEBUG (1): epoch= 15 node= 1 depth= 1 parent= 0 measurement= 62 
+0:12:39.904296917 DEBUG (1): epoch= 15 node= 1 to= 0 PSR= 305210a7d3c1f774730cf74b9ddd50afffc23df6d98954acfe4f407964da3f99 
+0:12:39.904296927 DEBUG (1): epoch= 15 node= 1 to= 0 bytes= 41 
+0:12:39.907241866 DEBUG (0): receiveAggTask(): PSR of epoch 15 from child 1 merged 
+0:12:39.907409702 DEBUG (1): An Agg package sent... True 
+0:12:40.000000038 DEBUG (0): 
+ ##################################### 
+0:12:40.000000038 DEBUG (0): #######   EPOCH   15    ############## 
+0:12:40.000000038 DEBUG (0): #####################################
+0:12:40.000000038 DEBUG (0): NodeID= 0 : EpochTimer fired, epoch= 15 , depth= 0 
+0:12:40.000000038 DEBUG (0): epoch= 15 node= 0 depth= 0 parent= 0 measurement= 62 
+0:12:40.000000038 DEBUG (0): EPOCH 15 : final PSR_t = 45686b94e7f0d86f3809ac243bf5b60397d6707e1119ad1a219dd75afb82ffd3 
+0:12:40.000000038 DEBUG (0): EPOCH 15 : decrypted fields: sumSq= 11913 , sum= 189 , count= 3 | participants (3): 0 1 2 
+0:12:40.000000038 DEBUG (0): EPOCH 15 : SECURE VARIANCE = 2.00 (sum= 189 , sumSq= 11913 , count= 3)  [integrity OK] 
+Node 0 connected with node 1 True True
+Node 0 connected with node 2 False False
+Node 1 connected with node 7 True True
+Node 2 connected with node 3 False False
+Node 4 connected with node 8 False False

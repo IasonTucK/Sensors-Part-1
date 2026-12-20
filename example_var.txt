@@ -1,0 +1,135 @@
+0:0:59.707031323 DEBUG (5): epoch= 1 node= 5 depth= 3 parent= 4 measurement= 58 
+0:0:59.804687514 DEBUG (4): epoch= 1 node= 4 depth= 2 parent= 1 measurement= 94 
+0:0:59.804687537 DEBUG (7): epoch= 1 node= 7 depth= 2 parent= 1 measurement= 60 
+0:0:59.804687556 DEBUG (2): epoch= 1 node= 2 depth= 2 parent= 1 measurement= 32 
+0:0:59.902343792 DEBUG (1): epoch= 1 node= 1 depth= 1 parent= 0 measurement= 60 
+0:1:0.000000038 DEBUG (0): epoch= 1 node= 0 depth= 0 parent= 0 measurement= 69 
+0:1:0.000000038 DEBUG (0): EPOCH 1 : final PSR_t = 04656da867de2372c7813839965bd6043a3a0f18ecbc4a0b9b4c2de9a6232723 
+0:1:0.000000038 DEBUG (0): EPOCH 1 : decrypted fields: sumSq= 9385 , sum= 161 , count= 3 | participants (3): 0 1 2 
+0:1:0.000000038 DEBUG (0): EPOCH 1 : SECURE VARIANCE = 248.22 (sum= 161 , sumSq= 9385 , count= 3)  [integrity OK] 
+0:1:49.707031323 DEBUG (5): epoch= 2 node= 5 depth= 3 parent= 4 measurement= 55 
+0:1:49.804687514 DEBUG (4): epoch= 2 node= 4 depth= 2 parent= 1 measurement= 85 
+0:1:49.804687537 DEBUG (7): epoch= 2 node= 7 depth= 2 parent= 1 measurement= 63 
+0:1:49.804687556 DEBUG (2): epoch= 2 node= 2 depth= 2 parent= 1 measurement= 26 
+0:1:49.902343792 DEBUG (1): epoch= 2 node= 1 depth= 1 parent= 0 measurement= 47 
+0:1:50.000000038 DEBUG (0): epoch= 2 node= 0 depth= 0 parent= 0 measurement= 74 
+0:1:50.000000038 DEBUG (0): EPOCH 2 : final PSR_t = 21a50fd653766a8f86d5a23e24d2cd3249a2d9dbacc650e19d9166125c6fda8a 
+0:1:50.000000038 DEBUG (0): EPOCH 2 : decrypted fields: sumSq= 22580 , sum= 350 , count= 6 | participants (6): 0 1 2 4 5 7 
+0:1:50.000000038 DEBUG (0): EPOCH 2 : SECURE VARIANCE = 360.56 (sum= 350 , sumSq= 22580 , count= 6)  [integrity OK] 
+0:2:39.707031323 DEBUG (5): epoch= 3 node= 5 depth= 3 parent= 4 measurement= 64 
+0:2:39.804687514 DEBUG (4): epoch= 3 node= 4 depth= 2 parent= 1 measurement= 94 
+0:2:39.804687537 DEBUG (7): epoch= 3 node= 7 depth= 2 parent= 1 measurement= 76 
+0:2:39.804687556 DEBUG (2): epoch= 3 node= 2 depth= 2 parent= 1 measurement= 30 
+0:2:39.902343792 DEBUG (1): epoch= 3 node= 1 depth= 1 parent= 0 measurement= 48 
+0:2:40.000000038 DEBUG (0): epoch= 3 node= 0 depth= 0 parent= 0 measurement= 57 
+0:2:40.000000038 DEBUG (0): EPOCH 3 : final PSR_t = 163e6269bcf2df86cfd6f5249bab08cd891df88900d0eaed0ca0fe476f50fefa 
+0:2:40.000000038 DEBUG (0): EPOCH 3 : decrypted fields: sumSq= 3249 , sum= 57 , count= 1 | participants (1): 0 
+0:2:40.000000038 DEBUG (0): EPOCH 3 : SECURE VARIANCE = 0.00 (sum= 57 , sumSq= 3249 , count= 1)  [integrity OK] 
+0:3:29.707031323 DEBUG (5): epoch= 4 node= 5 depth= 3 parent= 4 measurement= 58 
+0:3:29.804687514 DEBUG (4): epoch= 4 node= 4 depth= 2 parent= 1 measurement= 89 
+0:3:29.804687537 DEBUG (7): epoch= 4 node= 7 depth= 2 parent= 1 measurement= 66 
+0:3:29.804687556 DEBUG (2): epoch= 4 node= 2 depth= 2 parent= 1 measurement= 30 
+0:3:29.902343792 DEBUG (1): epoch= 4 node= 1 depth= 1 parent= 0 measurement= 59 
+0:3:30.000000038 DEBUG (0): epoch= 4 node= 0 depth= 0 parent= 0 measurement= 46 
+0:3:30.000000038 DEBUG (0): EPOCH 4 : final PSR_t = 33cb03899fb717d7b50e47b2d6ea358cee63b441c03fd3ca89ca295e65cfb10b 
+0:3:30.000000038 DEBUG (0): EPOCH 4 : decrypted fields: sumSq= 6497 , sum= 135 , count= 3 | participants (3): 0 1 2 
+0:3:30.000000038 DEBUG (0): EPOCH 4 : SECURE VARIANCE = 140.67 (sum= 135 , sumSq= 6497 , count= 3)  [integrity OK] 
+0:4:19.707031323 DEBUG (5): epoch= 5 node= 5 depth= 3 parent= 4 measurement= 50 
+0:4:19.804687514 DEBUG (4): epoch= 5 node= 4 depth= 2 parent= 1 measurement= 86 
+0:4:19.804687537 DEBUG (7): epoch= 5 node= 7 depth= 2 parent= 1 measurement= 76 
+0:4:19.804687556 DEBUG (2): epoch= 5 node= 2 depth= 2 parent= 1 measurement= 35 
+0:4:19.902343792 DEBUG (1): epoch= 5 node= 1 depth= 1 parent= 0 measurement= 68 
+0:4:20.000000038 DEBUG (0): epoch= 5 node= 0 depth= 0 parent= 0 measurement= 48 
+0:4:20.000000038 DEBUG (0): EPOCH 5 : final PSR_t = 37bf5f5a51792b00b11039b2fdf4df76aa8f481135eb56b7c312b3cdafaa90ce 
+0:4:20.000000038 DEBUG (0): EPOCH 5 : decrypted fields: sumSq= 23825 , sum= 363 , count= 6 | participants (6): 0 1 2 4 5 7 
+0:4:20.000000038 DEBUG (0): EPOCH 5 : SECURE VARIANCE = 310.58 (sum= 363 , sumSq= 23825 , count= 6)  [integrity OK] 
+0:5:9.707031323 DEBUG (5): epoch= 6 node= 5 depth= 3 parent= 4 measurement= 52 
+0:5:9.804687514 DEBUG (4): epoch= 6 node= 4 depth= 2 parent= 1 measurement= 94 
+0:5:9.804687537 DEBUG (7): epoch= 6 node= 7 depth= 2 parent= 1 measurement= 57 
+0:5:9.804687556 DEBUG (2): epoch= 6 node= 2 depth= 2 parent= 1 measurement= 36 
+0:5:9.902343792 DEBUG (1): epoch= 6 node= 1 depth= 1 parent= 0 measurement= 73 
+0:5:10.000000038 DEBUG (0): epoch= 6 node= 0 depth= 0 parent= 0 measurement= 38 
+0:5:10.000000038 DEBUG (0): EPOCH 6 : final PSR_t = 2d45c4573678a70b82361a060491a8965efdb3651d33f1da36094858195cc6ad 
+0:5:10.000000038 DEBUG (0): EPOCH 6 : decrypted fields: sumSq= 21562 , sum= 314 , count= 5 | participants (5): 0 1 4 5 7 
+0:5:10.000000038 DEBUG (0): EPOCH 6 : SECURE VARIANCE = 368.56 (sum= 314 , sumSq= 21562 , count= 5)  [integrity OK] 
+0:5:59.707031323 DEBUG (5): epoch= 7 node= 5 depth= 3 parent= 4 measurement= 48 
+0:5:59.804687514 DEBUG (4): epoch= 7 node= 4 depth= 2 parent= 1 measurement= 77 
+0:5:59.804687537 DEBUG (7): epoch= 7 node= 7 depth= 2 parent= 1 measurement= 46 
+0:5:59.804687556 DEBUG (2): epoch= 7 node= 2 depth= 2 parent= 1 measurement= 41 
+0:5:59.902343792 DEBUG (1): epoch= 7 node= 1 depth= 1 parent= 0 measurement= 90 
+0:6:0.000000038 DEBUG (0): epoch= 7 node= 0 depth= 0 parent= 0 measurement= 38 
+0:6:0.000000038 DEBUG (0): EPOCH 7 : final PSR_t = 12055276128fa4247bb46b459d2bdc1fcdc710d386ec2e33656409c0ab1d6b63 
+0:6:0.000000038 DEBUG (0): EPOCH 7 : decrypted fields: sumSq= 21574 , sum= 340 , count= 6 | participants (6): 0 1 2 4 5 7 
+0:6:0.000000038 DEBUG (0): EPOCH 7 : SECURE VARIANCE = 384.56 (sum= 340 , sumSq= 21574 , count= 6)  [integrity OK] 
+0:6:49.707031323 DEBUG (5): epoch= 8 node= 5 depth= 3 parent= 4 measurement= 54 
+0:6:49.804687514 DEBUG (4): epoch= 8 node= 4 depth= 2 parent= 1 measurement= 66 
+0:6:49.804687537 DEBUG (7): epoch= 8 node= 7 depth= 2 parent= 1 measurement= 39 
+0:6:49.804687556 DEBUG (2): epoch= 8 node= 2 depth= 2 parent= 1 measurement= 48 
+0:6:49.902343792 DEBUG (1): epoch= 8 node= 1 depth= 1 parent= 0 measurement= 76 
+0:6:50.000000038 DEBUG (0): epoch= 8 node= 0 depth= 0 parent= 0 measurement= 47 
+0:6:50.000000038 DEBUG (0): EPOCH 8 : final PSR_t = 4a8ed473611b28cbbcfae4d8054864295278a81e2e4924745f4ebc57b9e186fc 
+0:6:50.000000038 DEBUG (0): EPOCH 8 : decrypted fields: sumSq= 11810 , sum= 210 , count= 4 | participants (4): 0 1 2 7 
+0:6:50.000000038 DEBUG (0): EPOCH 8 : SECURE VARIANCE = 196.25 (sum= 210 , sumSq= 11810 , count= 4)  [integrity OK] 
+0:7:39.707031323 DEBUG (5): epoch= 9 node= 5 depth= 3 parent= 4 measurement= 54 
+0:7:39.804687514 DEBUG (4): epoch= 9 node= 4 depth= 2 parent= 1 measurement= 80 
+0:7:39.804687537 DEBUG (7): epoch= 9 node= 7 depth= 2 parent= 1 measurement= 36 
+0:7:39.804687556 DEBUG (2): epoch= 9 node= 2 depth= 2 parent= 1 measurement= 59 
+0:7:39.902343792 DEBUG (1): epoch= 9 node= 1 depth= 1 parent= 0 measurement= 85 
+0:7:40.000000038 DEBUG (0): epoch= 9 node= 0 depth= 0 parent= 0 measurement= 48 
+0:7:40.000000038 DEBUG (0): EPOCH 9 : final PSR_t = 18aa9320265979ccd030673e31d27252a9b8d7a09f34e3e6b4ca0650a0cb280a 
+0:7:40.000000038 DEBUG (0): EPOCH 9 : decrypted fields: sumSq= 23622 , sum= 362 , count= 6 | participants (6): 0 1 2 4 5 7 
+0:7:40.000000038 DEBUG (0): EPOCH 9 : SECURE VARIANCE = 296.89 (sum= 362 , sumSq= 23622 , count= 6)  [integrity OK] 
+0:8:29.707031323 DEBUG (5): epoch= 10 node= 5 depth= 3 parent= 4 measurement= 48 
+0:8:29.804687514 DEBUG (4): epoch= 10 node= 4 depth= 2 parent= 1 measurement= 68 
+0:8:29.804687537 DEBUG (7): epoch= 10 node= 7 depth= 2 parent= 1 measurement= 44 
+0:8:29.804687556 DEBUG (2): epoch= 10 node= 2 depth= 2 parent= 1 measurement= 72 
+0:8:29.902343792 DEBUG (1): epoch= 10 node= 1 depth= 1 parent= 0 measurement= 68 
+0:8:30.000000038 DEBUG (0): epoch= 10 node= 0 depth= 0 parent= 0 measurement= 47 
+0:8:30.000000038 DEBUG (0): EPOCH 10 : final PSR_t = 2283fa3b0a86862d16322cef78ca56fc2142899420e6c567acd745e3f02ec2b6 
+0:8:30.000000038 DEBUG (0): EPOCH 10 : decrypted fields: sumSq= 8769 , sum= 159 , count= 3 | participants (3): 0 1 7 
+0:8:30.000000038 DEBUG (0): EPOCH 10 : SECURE VARIANCE = 114.00 (sum= 159 , sumSq= 8769 , count= 3)  [integrity OK] 
+0:9:19.707031323 DEBUG (5): epoch= 11 node= 5 depth= 3 parent= 4 measurement= 49 
+0:9:19.804687514 DEBUG (4): epoch= 11 node= 4 depth= 2 parent= 1 measurement= 63 
+0:9:19.804687537 DEBUG (7): epoch= 11 node= 7 depth= 2 parent= 1 measurement= 51 
+0:9:19.804687556 DEBUG (2): epoch= 11 node= 2 depth= 2 parent= 1 measurement= 74 
+0:9:19.902343792 DEBUG (1): epoch= 11 node= 1 depth= 1 parent= 0 measurement= 67 
+0:9:20.000000038 DEBUG (0): epoch= 11 node= 0 depth= 0 parent= 0 measurement= 44 
+0:9:20.000000038 DEBUG (0): EPOCH 11 : final PSR_t = 352d75cb8cddf719fc7fdf4d38a1d38bd2787f56dcec40c8785e542e5cee3b04 
+0:9:20.000000038 DEBUG (0): EPOCH 11 : decrypted fields: sumSq= 20872 , sum= 348 , count= 6 | participants (6): 0 1 2 4 5 7 
+0:9:20.000000038 DEBUG (0): EPOCH 11 : SECURE VARIANCE = 114.67 (sum= 348 , sumSq= 20872 , count= 6)  [integrity OK] 
+0:10:9.707031323 DEBUG (5): epoch= 12 node= 5 depth= 3 parent= 4 measurement= 50 
+0:10:9.804687514 DEBUG (4): epoch= 12 node= 4 depth= 2 parent= 1 measurement= 48 
+0:10:9.804687537 DEBUG (7): epoch= 12 node= 7 depth= 2 parent= 1 measurement= 61 
+0:10:9.804687556 DEBUG (2): epoch= 12 node= 2 depth= 2 parent= 1 measurement= 75 
+0:10:9.902343792 DEBUG (1): epoch= 12 node= 1 depth= 1 parent= 0 measurement= 70 
+0:10:10.000000038 DEBUG (0): epoch= 12 node= 0 depth= 0 parent= 0 measurement= 43 
+0:10:10.000000038 DEBUG (0): EPOCH 12 : final PSR_t = 00f0fea549d2f4d0bad9c575f8f5af82463aace716706ffb87d32c2450e9613d 
+0:10:10.000000038 DEBUG (0): EPOCH 12 : decrypted fields: sumSq= 20899 , sum= 347 , count= 6 | participants (6): 0 1 2 4 5 7 
+0:10:10.000000038 DEBUG (0): EPOCH 12 : SECURE VARIANCE = 138.47 (sum= 347 , sumSq= 20899 , count= 6)  [integrity OK] 
+0:10:59.707031323 DEBUG (5): epoch= 13 node= 5 depth= 3 parent= 4 measurement= 39 
+0:10:59.804687514 DEBUG (4): epoch= 13 node= 4 depth= 2 parent= 1 measurement= 59 
+0:10:59.804687537 DEBUG (7): epoch= 13 node= 7 depth= 2 parent= 1 measurement= 60 
+0:10:59.804687556 DEBUG (2): epoch= 13 node= 2 depth= 2 parent= 1 measurement= 86 
+0:10:59.902343792 DEBUG (1): epoch= 13 node= 1 depth= 1 parent= 0 measurement= 60 
+0:11:0.000000038 DEBUG (0): epoch= 13 node= 0 depth= 0 parent= 0 measurement= 49 
+0:11:0.000000038 DEBUG (0): EPOCH 13 : final PSR_t = 3a38b8535a9cc430068d3cbf50ca3a596fdfddfa790689c44e69d580e93aaaca 
+0:11:0.000000038 DEBUG (0): EPOCH 13 : decrypted fields: sumSq= 21999 , sum= 353 , count= 6 | participants (6): 0 1 2 4 5 7 
+0:11:0.000000038 DEBUG (0): EPOCH 13 : SECURE VARIANCE = 205.14 (sum= 353 , sumSq= 21999 , count= 6)  [integrity OK] 
+0:11:49.707031323 DEBUG (5): epoch= 14 node= 5 depth= 3 parent= 4 measurement= 33 
+0:11:49.804687514 DEBUG (4): epoch= 14 node= 4 depth= 2 parent= 1 measurement= 71 
+0:11:49.804687537 DEBUG (7): epoch= 14 node= 7 depth= 2 parent= 1 measurement= 72 
+0:11:49.804687556 DEBUG (2): epoch= 14 node= 2 depth= 2 parent= 1 measurement= 82 
+0:11:49.902343792 DEBUG (1): epoch= 14 node= 1 depth= 1 parent= 0 measurement= 64 
+0:11:50.000000038 DEBUG (0): epoch= 14 node= 0 depth= 0 parent= 0 measurement= 51 
+0:11:50.000000038 DEBUG (0): EPOCH 14 : final PSR_t = 14717ee3cef857435688e4d250270483c52b1626cab140c92de01d137e16fbc2 
+0:11:50.000000038 DEBUG (0): EPOCH 14 : decrypted fields: sumSq= 24735 , sum= 373 , count= 6 | participants (6): 0 1 2 4 5 7 
+0:11:50.000000038 DEBUG (0): EPOCH 14 : SECURE VARIANCE = 257.81 (sum= 373 , sumSq= 24735 , count= 6)  [integrity OK] 
+0:12:39.707031323 DEBUG (5): epoch= 15 node= 5 depth= 3 parent= 4 measurement= 36 
+0:12:39.804687514 DEBUG (4): epoch= 15 node= 4 depth= 2 parent= 1 measurement= 73 
+0:12:39.804687537 DEBUG (7): epoch= 15 node= 7 depth= 2 parent= 1 measurement= 56 
+0:12:39.804687556 DEBUG (2): epoch= 15 node= 2 depth= 2 parent= 1 measurement= 65 
+0:12:39.902343792 DEBUG (1): epoch= 15 node= 1 depth= 1 parent= 0 measurement= 62 
+0:12:40.000000038 DEBUG (0): epoch= 15 node= 0 depth= 0 parent= 0 measurement= 62 
+0:12:40.000000038 DEBUG (0): EPOCH 15 : final PSR_t = 45686b94e7f0d86f3809ac243bf5b60397d6707e1119ad1a219dd75afb82ffd3 
+0:12:40.000000038 DEBUG (0): EPOCH 15 : decrypted fields: sumSq= 11913 , sum= 189 , count= 3 | participants (3): 0 1 2 
+0:12:40.000000038 DEBUG (0): EPOCH 15 : SECURE VARIANCE = 2.00 (sum= 189 , sumSq= 11913 , count= 3)  [integrity OK] 
