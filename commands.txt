@@ -5,3 +5,6 @@ sudo apt install libssl-dev
 
 gcc -o test_gmp test_gmp.c -lgmp && ./test_gmp
 gcc -o test_sha test_sha.c -lgmp -lcrypto && ./test_sha
+
+python mySimulation.py > log_sum.txt; grep "queryType=" log_sum.txt | head -1
+grep -E "EPOCH .* :|measurement=" log_sum.txt > example_sum.txt
