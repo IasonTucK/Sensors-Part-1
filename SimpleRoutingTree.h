@@ -25,14 +25,30 @@ enum{
 	TIMER_FAST_PERIOD=205, // 1/5 second
 	TIMER_LEDS_MILLI=1024, // 1 second
 
-	// ΠΡΟΣΘΗΚΗ: Το χρονικό παράθυρο (slot) κάθε επιπέδου του δέντρου μέσα στην εποχή (~0.1 sec).
+	// Το χρονικό παράθυρο (slot) κάθε επιπέδου του δέντρου μέσα στην εποχή (~0.1 sec).
 	TIMER_SLOT_MILLI=100,
 
-	// ΠΡΟΣΘΗΚΗ: Αίτηση ένταξης στο δέντρο (JoinRequest). Ένας κόμβος που δεν έχει πατέρα JOIN_WAIT_MILLI (~3 sec) μετά το
-	// boot (δηλαδή έχασε το routing μήνυμα του γείτονά του), ζητάει από τους γείτονές του να ξαναστείλουν το routing μήνυμά τους.
-	// Το ξαναζητάει το πολύ JOIN_MAX_TRIES φορές, ώστε ένας κόμβος χωρίς γείτονες να μη στέλνει για πάντα.
+	// Αίτηση ένταξης στο δέντρο (JoinRequest): αν ένας κόμβος δεν έχει πατέρα JOIN_WAIT_MILLI μετά το boot,
+	// ζητάει από τους γείτονες να ξαναστείλουν routing μήνυμα (το πολύ JOIN_MAX_TRIES φορές).
 	JOIN_WAIT_MILLI=3072,
 	JOIN_MAX_TRIES=3,
+
+	// [Μέρος 2] ΠΡΟΣΘΗΚΗ: Μέγιστος αριθμός κόμβων του δικτύου (η εκφώνηση λέει "το πολύ 64 κόμβοι").
+	// Ο κόμβος με ID i αντιστοιχεί στο bit i του πεδίου 'bitmap' του SecureAggMsg (8 bytes = 64 bits),
+	// οπότε τα IDs των κόμβων πρέπει να είναι 0..63.
+	// (Αντικαθιστά τα MAX_NODES / NUM_NODES που χρησιμοποιούσε ο κώδικας του Boot.booted() χωρίς να έχουν οριστεί πουθενά.)
+	MAX_NODES=64,
+
+	// [Μέρος 2] ΠΡΟΣΘΗΚΗ: Μεγέθη (σε bytes) των κρυπτογραφικών ποσοτήτων του SIES.
+	SIES_KEY_BYTES=32,   // K, k_i, K_t, k_{i,t}, p και PSR: 32 bytes (HMAC-SHA256 / διαφάνειες του μαθήματος)
+	SIES_SS_BYTES=20,    // secret share ss_{i,t}: 20 bytes (HMAC-SHA1)
+	SIES_BITMAP_BYTES=8, // 64 bits, ένα για κάθε πιθανό κόμβο
+
+	// [Μέρος 2] ΠΡΟΣΘΗΚΗ: Αποτελέσματα του ελέγχου της ρίζας (siesEvaluate() στο SRTreeC.nc).
+	SIES_OK=0,            // Ο έλεγχος ακεραιότητας πέρασε: το αποτέλεσμα γίνεται δεκτό
+	SIES_ERR_INTEGRITY=1, // Τα bytes 10..31 του αποκρυπτογραφημένου μηνύματος != Σss_{i,t} (αλλοίωση/παλιό ή χαμένο PSR)
+	SIES_ERR_FIELDS=2,    // Τα πεδία δεν συμφωνούν με το ερώτημα (π.χ. COUNT != πλήθος κόμβων του bitmap)
+	SIES_ERR_KEY=3,       // Το K_t δεν αντιστρέφεται mod p (πρακτικά αδύνατο)
 };
 
 /*
@@ -40,41 +56,37 @@ TODO: Εδώ δηλώνουμε τα είδη μηνυμάτων που θέλο
 
 NOTE: Αν προσθέω τύπο μηνύματος, να το προσθέσω και στο enum παραπάνω με έναν κωδικό.
 NOTE: Μέγιστο μέγεθος μηνύματος 29 bytes.
+[Μέρος 2] ΑΛΛΑΓΗ: Το μέγιστο μέγεθος αυξήθηκε σε 41 bytes με το 'CFLAGS += -DTOSH_DATA_LENGTH=41' στο Makefile
+(όπως στο Makefile του 5ου φροντιστηρίου, που είχε 32), γιατί το SecureAggMsg είναι 1 + 8 + 32 = 41 bytes.
 */
 typedef nx_struct RoutingMsg
 {
 	// ΑΦΑΙΡΕΣΗ: 'nx_uint16_t senderID;' (2 bytes). Ο αποστολέας υπάρχει ήδη στην κεφαλή του πακέτου
-	nx_uint8_t queryType; // Το 'queryType' που επέλεξε ο κόμβος 0
+	nx_uint8_t queryType; // Το 'queryType' που επέλεξε ο κόμβος 0 ([Μέρος 2]: 1=SECURE SUM, 2=SECURE AVG, 3=SECURE VARIANCE)
 	nx_uint8_t epochSec; // Η διακεια εποχής που επέλεξε ο κόμβος 0
 	nx_uint8_t depth;
 } RoutingMsg;
 
-typedef nx_struct SumAggMsg
-{
-	nx_uint16_t sum;
-	
-} SumAggMsg;
+// [Μέρος 2] ΑΦΑΙΡΕΣΗ (στο commit του συνεργάτη): Οι 4 δομές του 1ου μέρους SumAggMsg, AvgAggMsg, VarAggMsg, MaxAggMsg.
+// Πλέον όλα τα ερωτήματα στέλνουν το ίδιο κρυπτογραφημένο μήνυμα SecureAggMsg.
 
-typedef nx_struct AvgAggMsg
-{
-	nx_uint16_t sum;
-	nx_uint8_t count;
-	
-} AvgAggMsg;
-
-// VAR = sumSq/count - (sum/count)^2. Το sumSq φτάνει μέχρι 100 * 100^2 = 1000000 > 65535, άρα θέλει 32 bits.
-typedef nx_struct VarAggMsg
-{
-	nx_uint16_t sum;
-	nx_uint32_t sumSq;
-	nx_uint8_t count;
-	
-} VarAggMsg;
-
-typedef nx_struct MaxAggMsg
-{
-	nx_uint8_t maxVal;
-	
-} MaxAggMsg;
+// [Μέρος 2] ΑΛΛΑΓΗ: Ήταν 'typedef nx_struct SecureAggMsg { nx_uint8_t psr[32]; } SecureAggMsg;' (32 bytes).
+// Προστέθηκαν 2 πεδία ΠΡΙΝ το psr (σύνολο 41 bytes):
+//   - epoch:  Η εποχή t στην οποία ανήκει το PSR. Ο πατέρας προσθέτει ένα PSR μόνο αν είναι της εποχής που
+//             συλλέγει εκείνη τη στιγμή. Ένα PSR άλλης εποχής έχει κρυπτογραφηθεί με άλλα κλειδιά (K_t, k_{i,t}),
+//             οπότε αν προστεθεί θα χαλάσει την αποκρυπτογράφηση στη ρίζα.
+//   - bitmap: Ποιοι κόμβοι έχουν συνεισφέρει το PSR τους σε αυτό το (μερικό) άθροισμα: bit i = 1 για τον κόμβο i.
+//             Η ρίζα χρειάζεται το ΑΚΡΙΒΕΣ σύνολο των κόμβων που συμμετείχαν, για να υπολογίσει τα Σk_{i,t} και Σss_{i,t}
+//             (δημοσίευση, ενότητα IV-B "Discussion": ο querier χρησιμοποιεί μόνο τα secret shares των κόμβων που
+//             συνεισφέρουν στο αποτέλεσμα). Χωρίς αυτό, ένα χαμένο πακέτο ή ένας κόμβος που δεν μπήκε στο δέντρο
+//             (π.χ. οι κόμβοι 3 και 6 του topology.txt) θα έκαναν την επαλήθευση να αποτυγχάνει σε κάθε εποχή.
+//             Το bitmap στέλνεται χωρίς κρυπτογράφηση: αν κάποιος το αλλοιώσει, η ρίζα θα αθροίσει λάθος secret shares
+//             και ο έλεγχος ακεραιότητας θα αποτύχει.
+//   - psr:    Το κρυπτογραφημένο (μερικό) άθροισμα PSR = Σ (K_t * m_{i,t} + k_{i,t}) mod p, 32 bytes, big-endian.
+typedef nx_struct SecureAggMsg {
+	nx_uint8_t epoch;                        // [Μέρος 2] ΠΡΟΣΘΗΚΗ
+	nx_uint8_t bitmap[SIES_BITMAP_BYTES];    // [Μέρος 2] ΠΡΟΣΘΗΚΗ
+	nx_uint8_t psr[SIES_KEY_BYTES];          // (υπήρχε ήδη: 'nx_uint8_t psr[32];')
+} SecureAggMsg;
 
 #endif
