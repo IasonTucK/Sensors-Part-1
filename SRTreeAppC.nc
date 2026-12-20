@@ -1,5 +1,10 @@
 #include "SimpleRoutingTree.h"
 
+// [Μέρος 2] ΣΗΜΕΙΩΣΗ: Το αρχείο ΔΕΝ χρειάστηκε καμία αλλαγή για το SIES. Οι libgmp/libcrypto είναι απλές βιβλιοθήκες C
+// (καλούνται απευθείας μέσα στο SRTreeC.nc) και όχι components του TinyOS, οπότε δεν χρειάζονται wiring. Τα μηνύματα
+// SecureAggMsg χρησιμοποιούν τα ίδια AggSenderC/AggReceiverC (AM_AGGREGATEMSG) και τους ίδιους μετρητές
+// (EpochTimer, AggSendTimer) που προστέθηκαν στο 1ο μέρος.
+
 configuration SRTreeAppC @safe() { }
 implementation{
 	components SRTreeC; // Είναι το module που θα έχει τον κώδικα μας
