@@ -3,9 +3,6 @@
 	#include "printf.h"
 #endif
 
-// [Μέρος 2] ΠΡΟΣΘΗΚΗ: Οι βιβλιοθήκες για μεγάλους αριθμούς (libgmp) και HMAC (libcrypto), με την ίδια σειρά όπως
-// στο SRTreeC.nc του 5ου φροντιστηρίου. Χωρίς αυτά τα includes ο κώδικας του συνεργάτη (mpz_t, HMAC, ...) δεν έκανε
-// compile. Για τη σύνδεση (link) χρειάζονται και τα flags -lgmp -lcrypto στο sim.extra (βλ. αναφορά).
 #include <stdio.h>
 #include <string.h>
 #include <stdint.h>
@@ -18,60 +15,44 @@
 
 module SRTreeC
 {
-	// Εδώ αναφέρουμε όλα τα 'interfaces' που έχουμε
-	// Να πετάξουμε όσα 'interfaces' δεν χρειάζονται (πχ. Leds)
-
 	uses interface Boot;
 	uses interface Leds;
 	uses interface SplitControl as RadioControl;
-	// ΑΦΑΙΡΕΣΗ: 'uses interface SplitControl as SerialControl;' (μέσα σε #ifdef SERIAL_EN).
-	// Η σειριακή θύρα χρησιμοποιούνταν μόνο για να στέλνει η ρίζα τα NotifyParentMsg στο PC (πραγματικό hardware).
 
 	uses interface Packet as RoutingPacket;
 	uses interface AMSend as RoutingAMSend;
 	uses interface AMPacket as RoutingAMPacket;
 
-	// Νέα interfaces για τα δεδομένα συνάθροισης
+
 	uses interface Packet as AggPacket;
 	uses interface AMSend as AggAMSend;
 	uses interface AMPacket as AggAMPacket;
 	
-	// ΑΦΑΙΡΕΣΗ: Τα interfaces NotifyAMSend, NotifyAMPacket, NotifyPacket.
-	// Στο TAG δεν στέλνουμε NotifyParentMsg: ο πατέρας καταλαβαίνει τα παιδιά του όταν λάβει δεδομένα τους.
-
-	// ΑΦΑΙΡΕΣΗ: Τα interfaces SerialAMSend, SerialAMPacket, SerialPacket (μέσα σε #ifdef SERIAL_EN).
 	uses interface Timer<TMilli> as Led0Timer;
 	uses interface Timer<TMilli> as Led1Timer;
 	uses interface Timer<TMilli> as Led2Timer;
 	uses interface Timer<TMilli> as RoutingMsgTimer;
-	// ΠΡΟΣΘΗΚΗ: Ο περιοδικός μετρητής της εποχής. Χτυπάει μία φορά ανά εποχή, τη στιγμή που ο κόμβος
-	// πρέπει να λειτουργήσει (ανάλογα με το βάθος του).
+	
 	uses interface Timer<TMilli> as EpochTimer;
-	// ΠΡΟΣΘΗΚΗ: Μετρητής μιας χρήσης για την τυχαία καθυστέρηση της αποστολής προς τον πατέρα, μέσα στο slot του κόμβου.
+
 	uses interface Timer<TMilli> as AggSendTimer;
-	// ΠΡΟΣΘΗΚΗ: Μετρητής της αίτησης ένταξης στο δέντρο (JoinRequest), για κόμβους που έχασαν το routing μήνυμα.
+	
 	uses interface Timer<TMilli> as JoinTimer;
-	// ΑΦΑΙΡΕΣΗ: 'uses interface Timer<TMilli> as LostTaskTimer;'
-	// Η μόνη εντολή που τον ξεκινούσε ήταν σε σχόλιο, άρα δεν χτυπούσε ποτέ (νεκρός κώδικας).
+
 	
 	uses interface Receive as RoutingReceive;
-	// ΠΡΟΣΘΗΚΗ: Λήψη των δεδομένων συνάθροισης από τα παιδιά. Ήταν ήδη συνδεδεμένο στο SRTreeAppC.nc
-	// ('SRTreeC.AggReceive->...') αλλά δεν είχε δηλωθεί εδώ, οπότε δεν έκανε compile.
+	
 	uses interface Receive as AggReceive;
-	// ΑΦΑΙΡΕΣΗ: 'uses interface Receive as NotifyReceive;' και 'uses interface Receive as SerialReceive;'
 	
 	uses interface PacketQueue as RoutingSendQueue;
 	uses interface PacketQueue as RoutingReceiveQueue;
 	
-	// ΑΦΑΙΡΕΣΗ: Οι ουρές NotifySendQueue και NotifyReceiveQueue.
-
-	// Νέες ουρές για τα δεδομένα συνάθροισης
+	/
 	uses interface PacketQueue as AggSendQueue;
 	uses interface PacketQueue as AggReceiveQueue;
 
 	uses interface Random; // Για παραγωγή τυχαίων αριθμών
-	// ΠΡΟΣΘΗΚΗ: Αρχικοποίηση (seed) της γεννήτριας τυχαίων αριθμών. Χωρίς αυτό το RandomC ξεκινάει πάντα
-	// από seed = TOS_NODE_ID+1, άρα η ρίζα θα διάλεγε ΠΑΝΤΑ το ίδιο ερώτημα και την ίδια εποχή (όπως στο lab4).
+
 	uses interface ParameterInit<uint16_t> as SeedInit;
 }
 implementation
@@ -94,41 +75,23 @@ implementation
 	uint16_t  roundCounter; // Ορίζει σε ποιά εποχή είμαστε
 	
 	message_t radioRoutingSendPkt;
-	// ΑΦΑΙΡΕΣΗ: 'message_t radioNotifySendPkt;' (NotifyParentMsg).
-	// ΑΦΑΙΡΕΣΗ: 'message_t serialPkt;' και '//message_t serialRecPkt;' (σειριακή θύρα).
+
 	
 	// Αν είναι busy ο ασύρματος
 	bool RoutingSendBusy=FALSE;
-	// ΑΦΑΙΡΕΣΗ: 'bool NotifySendBusy=FALSE;' και 'bool serialBusy=FALSE;'
 	
-	// ΑΦΑΙΡΕΣΗ: Οι σημαίες lostRoutingSendTask, lostNotifySendTask, lostRoutingRecTask, lostNotifyRecTask.
-	// Τις διάβαζε μόνο το LostTaskTimer.fired(), που δεν εκτελούνταν ποτέ.
-	
-	// Αρχικοποιούνατι σε τιμές που λένε 'δε ξέρω το βάθος μου' και 'δεν ξέρω τον πατέρα μου' και έπειτα τα αλλάξουν
-	uint8_t curdepth; // Το τρέχον βάθος
-	uint16_t parentID; // Ποιός είναι ο πατέρας μου
+	uint8_t curdepth;
+	uint16_t parentID;
 
-	// ΠΡΟΣΘΗΚΗ: Οι παράμετροι του ερωτήματος. Τις διαλέγει τυχαία η ρίζα και τις μαθαίνουν οι υπόλοιποι κόμβοι
-	// από το RoutingMsg, κατά το χτίσιμο του δέντρου.
-	// [Μέρος 2] ΑΛΛΑΓΗ: Ήταν '1=SUM, 2=AVG, 3=VARIANCE, 4=MAX'. Το MAX δεν υπάρχει πια.
 	uint8_t queryType; // 1=SECURE SUM, 2=SECURE AVG, 3=SECURE VARIANCE
 	uint8_t epochSec; // Διάρκεια εποχής σε δευτερόλεπτα (30, 40, ..., 100)
 
-	// ΠΡΟΣΘΗΚΗ: Η μέτρηση του κόμβου στην τρέχουσα εποχή.
+	// Η μέτρηση του κόμβου στην τρέχουσα εποχή.
 	uint8_t measurement;
-
-	// [Μέρος 2] ΑΦΑΙΡΕΣΗ: Οι ακρυπτογράφητοι συσσωρευτές του 1ου μέρους
-	//     'uint16_t childSum;  uint32_t childSumSq;  uint8_t childCount;  uint8_t childMax;'
-	// Τα παιδιά στέλνουν πλέον μόνο κρυπτογραφημένα PSR, που αθροίζονται στο childPsrSum (mod p) χωρίς να
-	// αποκρυπτογραφηθούν (Φάση Συνένωσης M του SIES). Ο κόμβος δεν βλέπει ποτέ τις τιμές των παιδιών του.
-
-	// ΠΡΟΣΘΗΚΗ: Αποστολή των δεδομένων συνάθροισης (ίδια λογική με τα routing μηνύματα: ουρά + task + busy).
+	
 	message_t radioAggSendPkt;
 	bool AggSendBusy=FALSE;
-	// TRUE από τη στιγμή που χτυπάει ο EpochTimer μέχρι να φύγει το μήνυμα προς τον πατέρα (στη διάρκεια της τυχαίας
-	// καθυστέρησης). Τότε δεχόμαστε ακόμα δεδομένα από τα παιδιά για την τρέχουσα εποχή.
 	bool aggPending=FALSE;
-	// ΠΡΟΣΘΗΚΗ: Πόσες αιτήσεις ένταξης (JoinRequest) έχει στείλει ο κόμβος.
 	uint8_t joinTries=0;
 
 	
@@ -137,21 +100,7 @@ implementation
 	task void receiveRoutingTask();
 	task void sendAggTask(); // ΠΡΟΣΘΗΚΗ
 	task void receiveAggTask(); // ΠΡΟΣΘΗΚΗ
-	// ΑΦΑΙΡΕΣΗ: Οι δηλώσεις των tasks sendNotifyTask() και receiveNotifyTask().
 	
-	// ΑΦΑΙΡΕΣΗ: Οι συναρτήσεις setLostRoutingSendTask(), setLostNotifySendTask(), setLostNotifyRecTask(),
-	// setLostRoutingRecTask(). Άλλαζαν μόνο τις σημαίες lost* του νεκρού μηχανισμού 'lost task'.
-
-	// ΠΡΟΣΘΗΚΗ: Ξεκινάει (ή ξαναξεκινάει) τον περιοδικό μετρητή της εποχής, ανάλογα με το βάθος του κόμβου.
-	// Χρονοπρογραμματισμός του TAG: ένας κόμβος σε βάθος d χτυπάει d slots ΠΡΙΝ το τέλος κάθε εποχής:
-	//     1η φορά:   epochSec*1024 - curdepth*TIMER_SLOT_MILLI
-	//     μετά:      κάθε epochSec*1024
-	// Έτσι πρώτα λειτουργούν οι πιο βαθιοί κόμβοι, ένα slot μετά οι πατέρες τους κ.ο.κ., και τελευταία η ρίζα
-	// (βάθος 0), ακριβώς στο τέλος της εποχής. Η ρίζα έχει το αποτέλεσμα ήδη στο τέλος της 1ης εποχής.
-	// Το 'startPeriodicAt(t0, dt)' χτυπάει πρώτη φορά τη στιγμή t0+dt, οπότε δίνουμε t0 = -curdepth*TIMER_SLOT_MILLI
-	// (αρνητικό: οι πράξεις γίνονται modulo 2^32, όπως στο σχόλιο 'startPeriodicAt(-45*1024,60*1024)' του lab4).
-	// Ο χρόνος 0 είναι το boot του κόμβου (τοπικό ρολόι). Όλοι οι κόμβοι κάνουν boot σχεδόν ταυτόχρονα
-	// (mySimulation.py: 10 sec + i ticks), οπότε τα τέλη των εποχών συμπίπτουν σε όλο το δίκτυο.
 	void startEpochTimer()
 	{
 		uint32_t epochMilli = (uint32_t)epochSec * 1024;
@@ -162,8 +111,6 @@ implementation
 			TOS_NODE_ID, curdepth, epochMilli - offset, epochMilli);
 	}
 
-	// ΠΡΟΣΘΗΚΗ: Νέα μέτρηση σε κάθε εποχή. Στην 1η εποχή τυχαίος ακέραιος στο [1..100]. Στις επόμενες, τυχαίος
-	// ακέραιος που απέχει το πολύ 25% από την προηγούμενη μέτρηση (low..high) και πάντα στο [1..100].
 	void takeMeasurement()
 	{
 		uint8_t delta, low, high;
@@ -183,43 +130,28 @@ implementation
 			roundCounter, TOS_NODE_ID, curdepth, parentID, measurement);
 	}
 
-	// ΠΡΟΣΘΗΚΗ: Μηδενίζει το μερικό αποτέλεσμα των παιδιών, για να ξεκινήσει η επόμενη εποχή από την αρχή.
-	// [Μέρος 2] ΑΛΛΑΓΗ: Ήταν 'childSum = 0; childSumSq = 0; childCount = 0; childMax = 0;'.
+
 	// Τώρα μηδενίζει το κρυπτογραφημένο άθροισμα των παιδιών και το bitmap των κόμβων που συμμετέχουν.
-	// ΠΡΟΣΟΧΗ: Το childPsrSum πρέπει να έχει γίνει ήδη mpz_init (στο Boot.booted(), πριν την 1η κλήση).
 	void resetChildData()
 	{
 		mpz_set_ui(childPsrSum, 0);
 		memset(childBitmap, 0, SIES_BITMAP_BYTES);
 	}
 
-	// ======================================================================================================
-	// ===== [Μέρος 2] SIES: ΚΡΥΠΤΟΓΡΑΦΙΚΕΣ ΣΥΝΑΡΤΗΣΕΙΣ (ΑΡΧΗ) ==============================================
-	// Όλες οι συναρτήσεις αυτού του μπλοκ είναι απλή C (χωρίς 'call' και 'dbg'), ώστε να μπορούν να ελεγχθούν και
-	// εκτός TinyOS με gcc (έτσι ελέγξαμε την αποκρυπτογράφηση για 64 κόμβους και τα 3 ερωτήματα).
-	// Από τη libcrypto χρησιμοποιούνται ΜΟΝΟ οι συναρτήσεις του 5ου φροντιστηρίου: HMAC(), EVP_sha256(), EVP_sha1().
-	// Όλοι οι μεγάλοι αριθμοί μετατρέπονται από/σε πίνακες bytes σε μορφή big-endian (byte 0 = το πιο σημαντικό),
-	// όπως στον κώδικα του συνεργάτη (mpz_import/mpz_export με order=1, endian=1).
-	// ======================================================================================================
 
-	// [Μέρος 2] ΠΡΟΣΘΗΚΗ: "Κρυπτογραφεί" ένα string σε 32 bytes με HMAC-SHA256 (κλειδί = μήνυμα = το string).
-	// Με αυτή παράγονται τα p, K, k_i από strings που ορίζουμε εμείς (όπως επιτρέπει η εκφώνηση).
-	// Αντικαθιστά τις κλήσεις 'SHA256(...)' του Boot.booted() του συνεργάτη, γιατί η SHA256() δεν είναι από τις
-	// συναρτήσεις του 5ου φροντιστηρίου (η εκφώνηση: "από τη libcrypto θα χρειαστείτε μόνο τις συναρτήσεις που
-	// θα βρείτε στο 5ο φροντιστήριο") και θα χρειαζόταν επιπλέον το <openssl/sha.h>, που δεν γινόταν include.
+	// "Κρυπτογραφεί" ένα string σε 32 bytes με HMAC-SHA256
+	// Με αυτή παράγονται τα p, K, k_i από strings που ορίζουμε εμείς.
 	void hashString(const char* str, uint8_t out[SIES_KEY_BYTES])
 	{
 		unsigned int outLen = SIES_KEY_BYTES;
 		HMAC(EVP_sha256(), str, strlen(str), (const uint8_t*)str, strlen(str), out, &outLen);
 	}
 
-	// [Μέρος 2] ΠΡΟΣΘΗΚΗ: Το μόνιμο κλειδί k_i του κόμβου με ID 'nodeId' (32 bytes). Το string περιέχει το ID, οπότε το
+	// Το κλειδί k_i του κόμβου με ID 'nodeId' (32 bytes). Το string περιέχει το ID, οπότε το
 	// κλειδί είναι διαφορετικό για κάθε κόμβο. Το καλεί κάθε κόμβος για τον εαυτό του (Boot.booted()) και η ρίζα
 	// για όσους κόμβους βρει στο bitmap μιας εποχής (siesEvaluate()).
-	// Αντικαθιστά τον πίνακα 'allKeys[MAX_NODES][20]' του συνεργάτη, που η ρίζα γέμιζε για i = 0..NUM_NODES-1:
-	// πλέον η ρίζα δεν χρειάζεται να ξέρει από πριν πόσοι κόμβοι υπάρχουν (το NUM_NODES δεν ήταν ορισμένο πουθενά).
+
 	// Το memset είναι απαραίτητο: χωρίς αυτό τα bytes μετά το τέλος του string θα είχαν "σκουπίδια" της στοίβας
-	// (το ίδιο πρόβλημα έχει το test_sha.c του φροντιστηρίου, που περνάει όλα τα 32 bytes του local_key στο HMAC).
 	void deriveNodeKey(uint16_t nodeId, uint8_t out[SIES_KEY_BYTES])
 	{
 		char seedStr[32];
@@ -556,43 +488,27 @@ implementation
 		}
 	}
 	
-	// [Μέρος 2] Φάση Setup του SIES: κάθε κόμβος παράγει μόνος του τα p, K, k_i (χωρίς ανταλλαγή μηνυμάτων).
+	// Κάθε κόμβος παράγει μόνος του τα p, K, k_i (χωρίς ανταλλαγή μηνυμάτων).
 	event void Boot.booted(){
 		uint8_t pHash[32];
 		char pHex[65];
-		// [Μέρος 2] ΑΦΑΙΡΕΣΗ: 'uint8_t tmpHash[32];', 'char seedStr[32];' και 'uint8_t i;'. Χρειάζονταν μόνο για τις
-		// κλήσεις SHA256() και τον βρόχο του allKeys, που αντικαταστάθηκαν (βλ. παρακάτω).
-
-		// 1. Παραγωγή κοινού πρώτου αριθμού p (ίδιος σε όλους)
-		// [Μέρος 2] ΑΛΛΑΓΗ: Ήταν 'SHA256((const uint8_t*)"SIES_COMMON_PRIME_P", 19, pHash);'
-		// Χρησιμοποιούμε HMAC-SHA256 (hashString()), γιατί η SHA256() δεν είναι από τις συναρτήσεις του 5ου φροντιστηρίου.
-		// Τα υπόλοιπα βήματα του συνεργάτη έμειναν ίδια: το πιο σημαντικό byte γίνεται 01xxxxxx, άρα ο αριθμός είναι στο
-		// [2^254, 2^255), και η mpz_nextprime() δίνει τον επόμενο πρώτο. Το p είναι μεγαλύτερο από κάθε δυνατό άθροισμα
-		// plaintexts (< 2^244), οπότε το mod p δεν "αναδιπλώνει" ποτέ το άθροισμα των m_{i,t}.
-		hashString("SIES_COMMON_PRIME_P", pHash);
-		pHash[0] = (pHash[0] & 0x7F) | 0x40;
+	
+		hashString("SIES_COMMON_PRIME_P", pHash); // Παράγει 32 bytes (ίδια σε όλους τους κόμβους) από το σταθερό string
+		pHash[0] = (pHash[0] & 0x7F) | 0x40; // [2^254, 2^255)
 		mpz_init(p_mpz);
-		mpz_import(p_mpz, 32, 1, 1, 1, 0, pHash);
+		mpz_import(p_mpz, 32, 1, 1, 1, 0, pHash); // Μετατρέπει τα 32 bytes (big-endian) στον μεγάλο ακέραιο p_mpz
 		mpz_nextprime(p_mpz, p_mpz);
 
 		// Αρχικοποίηση του συσσωρευτή παιδιών σε 0
 		mpz_init_set_ui(childPsrSum, 0);
 
-		// 2. Παραγωγή Master Key K (ίδιο σε όλους)
-		// [Μέρος 2] ΑΛΛΑΓΗ: Ήταν 'SHA256((const uint8_t*)"SIES_MASTER_KEY_K", 17, tmpHash); memcpy(masterKey, tmpHash, 20);'
-		// Τώρα HMAC-SHA256 και κρατάμε και τα 32 bytes.
+		// Παραγωγή Master Key K (ίδιο σε όλους)
 		hashString("SIES_MASTER_KEY_K", masterKey);
 
-		// 3. Παραγωγή προσωπικού κλειδιού k_i (διαφορετικό ανά κόμβο λόγω TOS_NODE_ID)
-		// [Μέρος 2] ΑΛΛΑΓΗ: Ήταν 'sprintf(seedStr, "SIES_NODE_KEY_%u", TOS_NODE_ID); SHA256(...); memcpy(myKey, tmpHash, 20);'
-		// Τώρα με την deriveNodeKey(), την ΙΔΙΑ συνάρτηση που χρησιμοποιεί η ρίζα για να βρει το k_i κάθε κόμβου.
+		// Παραγωγή προσωπικού κλειδιού k_i (διαφορετικό ανά κόμβο λόγω TOS_NODE_ID)
 		deriveNodeKey(TOS_NODE_ID, myKey);
 
-		// 4. [Μέρος 2] ΑΦΑΙΡΕΣΗ: Ο βρόχος της ρίζας
-		//        'if (TOS_NODE_ID == 0) { for (i = 0; i < NUM_NODES; i++) { ... memcpy(allKeys[i], tmpHash, 20); } }'
-		//    Η ρίζα βρίσκει το k_i ενός κόμβου μόνο όταν το χρειαστεί, με την deriveNodeKey(i, ...) (βλ. siesEvaluate()).
-
-		// [Μέρος 2] ΠΡΟΣΘΗΚΗ: Εκτύπωση του p (μία φορά, από τη ρίζα), για τα παραδείγματα εκτέλεσης της αναφοράς.
+		// Εκτύπωση του p (μία φορά, από τη ρίζα) για  αναφορά.
 		if (TOS_NODE_ID == 0)
 		{
 			mpzToBytes32(pHash, p_mpz);
@@ -600,7 +516,7 @@ implementation
 			dbg("SRTreeC", "SIES setup: p = %s \n", pHex);
 		}
 
-		// Ο παλιός κώδικας
+		// παλιός κώδικας
 		call RadioControl.start();
 		setRoutingSendBusy(FALSE);
 		roundCounter = 0;
@@ -618,9 +534,6 @@ implementation
 			parentID = -1;
 		}
 	}
-
-	// [Μέρος 2] ΑΦΑΙΡΕΣΗ: Εδώ υπήρχε 2ο αντίγραφο της 'void mpzToBytes32(uint8_t out[32], const mpz_t val)'.
-	// Δύο ορισμοί της ίδιας συνάρτησης δεν κάνουν compile (redefinition). Κρατήθηκε μόνο ο ορισμός πιο πάνω.
 
 	event void RadioControl.startDone(error_t err) // To 'boot' του αισθητήρα ολοκληρώθηκε (ήρθε το event)
 	{
